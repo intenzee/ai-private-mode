@@ -7,3 +7,5 @@ playwright-report/
 
 # Private planning notes: kept on this computer only
 BRIEF.md
+.vercel
+.env*

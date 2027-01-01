@@ -14,6 +14,16 @@
 <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
 <title>Private mode for AI chats</title>
 <meta name="description" content="Hide private details before you paste text into an AI chat, then put them back in the reply. Everything happens on your device.">
+<link rel="canonical" href="https://ai-private-mode.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-private-mode.vercel.app/">
+<meta property="og:title" content="Private mode for AI chats">
+<meta property="og:description" content="Hide private details before you paste text into an AI chat, then put them back in the reply. Everything happens on your device.">
+<meta property="og:image" content="https://ai-private-mode.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="My number is 98765 43210 becomes My number is [PHONE-1]">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd84d'/%3E%3Crect x='5' y='12' width='22' height='8' rx='2' fill='%2316202c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/src/styles.css">
 </head>
@@ -130,6 +140,17 @@
     </div>
   </section>
 </main>
+
+<footer class="foot">
+  <p><strong>It can miss things.</strong> In our hardest test it missed about 1 name in 6. Always read the safe text before you send it.</p>
+  <p>Like any website, our host (Vercel) can see that someone opened this page, including their internet address. It never gets your text, and we use no cookies or trackers.</p>
+  <p class="foot-links">
+    <a href="https://github.com/intenzee/ai-private-mode" rel="noreferrer noopener">See the code</a>
+    <a href="https://github.com/intenzee/ai-private-mode#measured-accuracy" rel="noreferrer noopener">How accurate is it?</a>
+    <a href="https://github.com/intenzee/ai-private-mode/issues" rel="noreferrer noopener">Report a problem</a>
+  </p>
+  <p>Reports are public, so never put real private details in one.</p>
+</footer>
 
 <div class="pick" id="pick" hidden><button type="button" class="main" id="pick-hide"></button></div>
 

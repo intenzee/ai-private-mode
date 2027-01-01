@@ -57,6 +57,15 @@ a { color: var(--action); }
 :focus-visible { outline: 3px solid var(--action); outline-offset: 2px; }
 
 .top, main { max-width: 70rem; margin: 0 auto; padding-inline: 1rem; }
+.foot {
+  max-width: 70rem; margin: 0 auto; padding: 1.5rem 1rem 2.5rem;
+  border-top: 1px solid var(--line); color: var(--soft); font-size: 1rem;
+}
+.foot p { max-width: 42rem; }
+.foot p + p { margin-top: .75rem; }
+.foot strong { color: var(--ink); }
+.foot-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .top { padding-block: 1.5rem 1.75rem; }
 h1 { font-size: 1.75rem; font-weight: 750; letter-spacing: -0.015em; }
 .lead { margin-top: .5rem; max-width: 36rem; }

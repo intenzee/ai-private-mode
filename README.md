@@ -2,6 +2,8 @@
 
 Hides private details before your text reaches ChatGPT, Gemini or Claude, and puts them back in the reply. Everything happens on your device.
 
+**Use it now: https://ai-private-mode.vercel.app** (free, no account, nothing to install)
+
 > You write: My Aadhaar is 2345 6789 0124, write a complaint letter
 > The AI sees: My Aadhaar is [AADHAAR-1], write a complaint letter
 > You read the reply with your real number back in place
@@ -15,7 +17,7 @@ Two forms share one engine:
 
 It looks for Aadhaar, PAN, phone numbers, cards, UPI IDs, email, IFSC, bank account numbers, passwords and PINs, one-time codes, names and addresses, in English, Hindi and Hindi-English.
 
-## Try it
+## Run it yourself
 
 You need Node 22.18 or newer. In this folder:
 
@@ -68,6 +70,7 @@ So expect about one name in six to be missed, and some addresses, one-time codes
 
 - No analytics, accounts, cookies or storage. Values live in memory until the tab closes.
 - The website's security policy makes the browser block every outgoing connection from the page.
+- The live site is hosted on Vercel, which can see that someone opened the page, as any host can. It never gets your text.
 - The extension asks for no extra permissions and runs only on the three AI sites.
 - Tests record all traffic in a real browser and fail if a private value appears in it, even disguised (encoded, or with other separators). Another test fails if shipped code uses any of the known ways to send or store data.
 
@@ -79,6 +82,9 @@ So expect about one name in six to be missed, and some addresses, one-time codes
 | `npm run e2e` | Website and extension in Chromium, including recorded traffic. First time on a new computer: `npx playwright install chromium` |
 | `npm run eval` | Accuracy, per type |
 | `npm run check` | Everything |
+| `LIVE_URL=https://ai-private-mode.vercel.app npm run e2e:web` | The same browser tests, run against the live site |
+
+GitHub runs the tests on every push. Vercel then publishes `main` with the security headers in [vercel.json](vercel.json), which a test keeps equal to the page's own policy.
 
 ## Limits
 
@@ -88,6 +94,7 @@ So expect about one name in six to be missed, and some addresses, one-time codes
 - Only English and Devanagari letters. Tamil, Bengali and other scripts are not covered.
 - Tested only in Chromium. Safari, Firefox and real phones are untested.
 - Context can still identify you. Hiding a name does not hide a rare illness in a small town.
-- No name, domain or licence has been chosen.
+- The name is a working title, and no licence has been chosen yet.
+- The extension is not in the Chrome Web Store. You have to build and load it yourself.
 
 More detail: [engine](packages/core/README.md), [names](packages/names/README.md), [website](apps/web/README.md), [extension](apps/extension/README.md), [accuracy](eval/README.md).

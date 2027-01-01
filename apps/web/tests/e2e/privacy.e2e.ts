@@ -100,7 +100,9 @@ test('the browser blocks a planted attempt to send text out, from the page and f
 test('links to AI chats carry no text and no referrer', async ({ page }) => {
   await open(page);
   await check(page, MESSAGE);
-  const links = await page.locator('a').evaluateAll((as) => as.map((a) => ({ href: a.getAttribute('href'), rel: a.getAttribute('rel') })));
+  const links = await page.locator('main a').evaluateAll((as) => as.map((a) => ({ href: a.getAttribute('href'), rel: a.getAttribute('rel') })));
   expect(links).toEqual(['https://chatgpt.com/', 'https://gemini.google.com/', 'https://claude.ai/'].map((href) => ({ href, rel: 'noreferrer noopener' })));
+  const rels = await page.locator('footer a').evaluateAll((as) => as.map((a) => a.getAttribute('rel')));
+  expect(new Set(rels)).toEqual(new Set(['noreferrer noopener']));
   await expect(page.locator('meta[name=referrer]')).toHaveAttribute('content', 'no-referrer');
 });
