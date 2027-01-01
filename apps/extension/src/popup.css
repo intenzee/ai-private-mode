@@ -7,6 +7,7 @@ h1 { font-size: 16px; margin: 0 0 10px; }
 p { margin: 0 0 10px; }
 #state { padding: 9px 12px; border-radius: 9px; font-weight: 600; background: var(--bad); color: var(--bad-text); }
 #state.on { background: var(--good); color: var(--good-text); }
+[hidden] { display: none !important; }
 #more:empty { display: none; }
 ul { margin: 0; padding: 0 0 0 17px; color: var(--quiet); font-size: 13px; }
 li + li { margin-top: 5px; }

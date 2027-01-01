@@ -53,6 +53,8 @@ export function installGuard({ adapter, session, inspect, layer, asks, sync, onR
     sync();
     const text = readBox(box);
     if (!text.trim()) return;
+    // Turned off in this chat. Only note that a message left, so a new chat stays the same chat when it gets its address.
+    if (session.off) { session.markSent(); return; }
     if (isApproved(text) || (clean?.text === text && clean.version === session.version)) { left(); return; }
     stop(e);
     startHold(box, e);
@@ -185,14 +187,20 @@ export function installGuard({ adapter, session, inspect, layer, asks, sync, onR
     clearTimeout(typing);
     typing = setTimeout(() => {
       const text = readBox(box);
-      if (!busy && text.trim()) { sync(); void check(text); }
+      if (busy || !text.trim()) return;
+      sync();
+      if (!session.off) void check(text);
     }, 120);
   });
 
-  const warnFiles = () => layer.notice('files', 'Files are not checked',
-    'Private mode cannot look inside files, photos or voice. Private details in them will reach the AI.');
+  const warnFiles = () => {
+    sync();
+    if (!session.off) layer.notice('files', 'Files are not checked', 'Private mode cannot look inside files, photos or voice. Private details in them will reach the AI.');
+  };
   const incoming = (e: ClipboardEvent | DragEvent, data: DataTransfer | null) => {
     if (gate.open || !data) return;
+    sync();
+    if (session.off && !busy) return;
     const box = adapter.findBox();
     const text = data.getData('text/plain');
     if (data.files.length && !text) { warnFiles(); return; }
@@ -200,7 +208,6 @@ export function installGuard({ adapter, session, inspect, layer, asks, sync, onR
     stop(e);
     if (busy) return;
     if (data.files.length) layer.notice('only-text', 'Only the text was pasted', 'What you pasted also had a picture or file. Private mode cannot check those, so it left them out.');
-    sync();
     busy = 'filling';
     void handlePaste(box, text)
       .catch(() => layer.notice('paste', 'Nothing was pasted', 'Private mode had a problem while checking the text.'))
@@ -223,6 +230,8 @@ export function installGuard({ adapter, session, inspect, layer, asks, sync, onR
   on('focusin', (e) => {
     const el = e.target;
     if (!(el instanceof HTMLTextAreaElement || (el instanceof HTMLElement && el.isContentEditable))) return;
+    sync();
+    if (session.off) return;
     const box = adapter.findBox();
     if (!box) { layer.noBox(); return; }
     if (box === el || box.contains(el) || warned.has(el)) return;

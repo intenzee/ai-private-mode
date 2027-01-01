@@ -84,8 +84,15 @@ textarea { display: block; flex: none; height: 150px; resize: vertical; }
 .notice strong { display: block; font-weight: 650; }
 .notice button { color: inherit; border-color: var(--warn-line); background: none; }
 
+.dock { position: fixed; z-index: 2147483646; display: flex; gap: 6px; max-width: calc(100vw - 16px); }
+.track { width: 26px; height: 15px; border-radius: 999px; background: var(--accent); position: relative; flex: none; }
+.track::after { content: ""; position: absolute; top: 2px; left: 13px; width: 11px; height: 11px; border-radius: 50%; background: var(--on-accent); }
+.toggle[aria-checked="false"] .track { background: var(--quiet); }
+.toggle[aria-checked="false"] .track::after { left: 2px; background: var(--bg); }
+.toggle[aria-checked="false"] { background: var(--warn); border-color: var(--warn-line); color: var(--warn-text); }
+@media (forced-colors: active) { .track { border: 1px solid; } .track::after { background: CanvasText; } }
 .pill {
-  position: fixed; z-index: 2147483646; display: flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
+  display: flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
   font-size: 13px; background: var(--bg); box-shadow: 0 2px 10px rgb(0 0 0 / .1);
 }
 .pill.did { background: var(--chip); color: var(--chip-text); border-color: transparent; }

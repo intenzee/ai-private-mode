@@ -1,5 +1,5 @@
 {
-  "name": "@pm/extension", "version": "0.3.0", "private": true, "type": "module",
+  "name": "@pm/extension", "version": "0.4.0", "private": true, "type": "module",
   "scripts": { "build": "node build.ts", "e2e": "npm run build && playwright test",
     "pictures": "playwright test -c store/playwright.config.ts",
     "zip": "npm run build && rm -f store/*.zip && cd dist && zip -qrX ../store/private-mode-$npm_package_version.zip . -x '.*'" }

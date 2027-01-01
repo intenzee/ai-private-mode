@@ -4,7 +4,7 @@ Developer dashboard: https://chrome.google.com/webstore/devconsole
 
 ## Package
 
-Upload `private-mode-0.3.0.zip` from this folder. It is not kept in git. Make it again with `npm run zip -w @pm/extension`, and the pictures with `npm run pictures -w @pm/extension`. Raise `version` in `src/manifest.json` and `package.json` before every new upload.
+Upload `private-mode-0.4.0.zip` from this folder. It is not kept in git. Make it again with `npm run zip -w @pm/extension`, and the pictures with `npm run pictures -w @pm/extension`. Raise `version` in `src/manifest.json` and `package.json` before every new upload.
 
 ## Store listing
 
@@ -29,6 +29,7 @@ Good to know:
 
 • Everything happens in your browser. Your text is not sent to us.
 • No account, no adverts, no tracking.
+• Turn it off in any chat where you do not need it, with the switch above the message box.
 • Turn on "Ask me before each message" to check and change what is hidden.
 • Use the Private box to write before the site sees anything.
 

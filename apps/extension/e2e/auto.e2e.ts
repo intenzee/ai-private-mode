@@ -11,8 +11,8 @@ for (const site of SITES) {
       await c.type(MESSAGE);
       if (how === 'Enter') await c.page.keyboard.press('Enter'); else await c.page.locator(site.send).click();
       await expect.poll(() => c.posted).toEqual([SAFE]);
-      await expect(c.page.locator('.pill')).toHaveText(/^2 hidden: /);
-      await expect(c.page.locator('.pill')).not.toContainText(EMAIL);
+      await expect(c.page.locator('.pill.box')).toHaveText(/^2 hidden: /);
+      await expect(c.page.locator('.pill.box')).not.toContainText(EMAIL);
       await expect(c.inCard).toContainText(AADHAAR);
       await expect(c.inCard).toContainText(EMAIL);
       await expect(c.page.locator('dialog')).toHaveCount(0);
@@ -59,7 +59,7 @@ test('an editor that refuses the safe text stops an automatic send', async ({ op
   await expect(c.page.locator('.notice', { hasText: 'Your message was not sent' })).toContainText('not protected');
   await c.page.waitForTimeout(500);
   expect(c.posted).toEqual([]);
-  await expect(c.page.locator('.pill')).toHaveText('Private box');
+  await expect(c.page.locator('.pill.box')).toHaveText('Private box');
   c.expectNoLeak(EMAIL);
 });
 

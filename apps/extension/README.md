@@ -18,6 +18,7 @@ The extension's button in the toolbar says whether the current page is recognise
 ## How it works
 
 - **Sending.** It catches Enter, the send button and form submit before the page's own code does, and holds the message while it is checked on your device. Everything found is then hidden and the message goes, with no extra step. A small note says what kinds of detail were hidden. Before pressing send, the extension reads the box back, and only goes on if the protected text is there and no hidden value is left. Differences in spacing and blank lines are ignored in that comparison, because editors change them. If nothing is found, the message goes, with no claim that it is safe.
+- **Off in one chat.** The switch above the message box, also in the toolbar popup, turns hiding off in the chat you are in. Messages and pastes then go to the site as they are, with no checks or warnings. Details hidden earlier still show in the replies. Other chats and new chats stay on. The choice is kept in the tab's memory only, so reloading the page turns hiding on again.
 - **Ask me first.** A switch in the toolbar popup. With it on, a card comes up before each message or paste with private details. It shows each item with a tick box, a way to hide more text, and a preview of what the AI will see.
 - **If a check fails**, the message is held and you are asked what to do, in both modes.
 - **Pasting and dropping text.** Checked before the page gets it. Only plain text is passed on, so formatting is lost.
@@ -53,7 +54,7 @@ One: `storage`, which Chrome shows no warning for. It keeps a single yes or no, 
 - **Only the main message box is checked.** Editing an old message, or any other box, gets a warning and no check.
 - **Layout changes can break it.** If the box cannot be found on a chat page, a warning says the page is not protected. On other pages, such as lists and settings, it comes up only if you start writing in a large text box. Once closed, a warning stays closed until you open another page. If no reply can be found within 30 seconds of sending, a warning says so. If only the send button cannot be found, clicking it is not checked, but Enter still is. Buttons are partly found by their English names, so other site languages are more likely to fail.
 - It guards against ordinary page code, not a hostile site or other extensions. A hostile page could still test a guess with `window.find()`, or ask you to type details somewhere else.
-- After "Send without hiding" or an unticked item, the AI gets the real text.
+- After "Send without hiding", an unticked item, or while hiding is off in a chat, the AI gets the real text.
 - It does not make you anonymous, and it is not a legal compliance tool.
 
 ## Tests

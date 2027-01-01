@@ -35,7 +35,11 @@ export class Layer {
   private shown = new Map<string, HTMLElement>();
   /** Standing warnings the person has closed on this page. */
   private closed = new Set<string>();
-  private pill = h('button', { type: 'button', class: 'pill', hidden: true, title: 'Write here first. The site only gets the version you approve.' });
+  private pill = h('button', { type: 'button', class: 'pill box', title: 'Write here first. The site only gets the version you approve.' });
+  /** Sits above the message box: the switch for this chat, and the private box. */
+  private dock = h('div', { class: 'dock', hidden: true });
+  private toggle = h('button', { type: 'button', class: 'pill toggle', role: 'switch', 'aria-checked': 'true', 'aria-label': 'Hide private details in this chat' });
+  private toggleText = h('span', {}, 'Hiding on');
   private pillText = h('span', {}, 'Private box');
   private said = h('div', { class: 'unseen', role: 'status' });
   private flash = '';
@@ -44,7 +48,7 @@ export class Layer {
   private draft = '';
   private cancel = () => this.finish?.({ do: 'edit' });
 
-  constructor(needs: Needs, onPrivateBox: () => void) {
+  constructor(needs: Needs, onPrivateBox: () => void, onToggle: () => void) {
     this.needs = needs;
     const ns = 'http://www.w3.org/2000/svg';
     const lock = document.createElementNS(ns, 'svg');
@@ -54,7 +58,9 @@ export class Layer {
     path.setAttribute('d', 'M3.5 7.5h9v6h-9zM5.5 7.5V5a2.5 2.5 0 0 1 5 0v2.5');
     lock.append(path);
     this.pill.append(lock, this.pillText);
-    this.root.body.append(pressable(this.pill, onPrivateBox), this.said, this.notices);
+    this.toggle.append(h('span', { class: 'track' }), this.toggleText);
+    this.dock.append(pressable(this.toggle, onToggle), pressable(this.pill, onPrivateBox));
+    this.root.body.append(this.dock, this.said, this.notices);
   }
 
   /** Puts the layer on the page, or back on it if the site removed it. */
@@ -65,14 +71,22 @@ export class Layer {
     document.documentElement.append(this.root.host);
   }
 
-  /** Keeps the small button just above the message box. */
+  /** Keeps the small buttons just above the message box. */
   placePill(composer: Element | null): void {
-    this.pill.hidden = !composer;
+    this.dock.hidden = !composer;
     if (!composer) return;
     const r = composer.getBoundingClientRect();
-    const above = r.top - this.pill.offsetHeight - 8;
-    this.pill.style.top = `${Math.max(8, above)}px`;
-    this.pill.style.left = `${Math.max(8, Math.min(r.right, innerWidth - 8) - this.pill.offsetWidth)}px`;
+    const above = r.top - this.dock.offsetHeight - 8;
+    this.dock.style.top = `${Math.max(8, above)}px`;
+    this.dock.style.left = `${Math.max(8, Math.min(r.right, innerWidth - 8) - this.dock.offsetWidth)}px`;
+  }
+
+  /** Whether hiding is on in this chat. */
+  showState(on: boolean): void {
+    if (this.toggle.getAttribute('aria-checked') === String(on)) return;
+    this.toggle.setAttribute('aria-checked', String(on));
+    this.toggleText.textContent = on ? 'Hiding on' : 'Hiding off in this chat';
+    this.pill.hidden = !on;
   }
 
   /** Shown while a message is held and no card is open, so a slow check does not look like nothing. */

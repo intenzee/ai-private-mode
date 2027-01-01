@@ -7,7 +7,7 @@ import { createInspector } from './hide.ts';
 import { followMode } from './mode.ts';
 import { Replies } from './replies.ts';
 import { Session } from './session.ts';
-import type { PageStatus } from './status.ts';
+import type { Ask, PageStatus } from './status.ts';
 import { Layer } from './ui/layer.ts';
 import { installShield, matchTheme } from './ui/shield.ts';
 
@@ -35,6 +35,7 @@ function start(adapter: SiteAdapter): void {
   const layer = new Layer(
     { inspect, preview: (text, pieces) => session.preview(text, pieces), matcher: () => session.matcher() },
     () => void guard.openPrivateBox(),
+    () => turn(session.off),
   );
   const replies = new Replies(session);
 
@@ -54,9 +55,19 @@ function start(adapter: SiteAdapter): void {
   let noBoxSince = 0;
   let noSendSince = 0;
 
+  /** Turns hiding on or off in this chat. Details hidden before still show in the replies. */
+  function turn(on: boolean): void {
+    sync();
+    session.turn(on);
+    layer.showState(on);
+    if (!on) for (const id of ['no-box', 'no-send', 'files']) layer.clearNotice(id);
+    schedule();
+  }
+
   function look(): void {
     layer.attach();
     sync();
+    layer.showState(!session.off);
     const now = Date.now();
     if (path !== location.pathname) {
       path = location.pathname;
@@ -76,7 +87,7 @@ function start(adapter: SiteAdapter): void {
       noSendSince = missing ? noSendSince || now : 0;
       if (missing && now - noSendSince > 1500) {
         status = 'no-send';
-        layer.standing('no-send', 'Private mode cannot find the send button',
+        if (!session.off) layer.standing('no-send', 'Private mode cannot find the send button',
           'If you click send, your message will not be checked. Press Enter to send instead, or use the Private box.');
       } else if (!missing) {
         status = 'on';
@@ -88,7 +99,7 @@ function start(adapter: SiteAdapter): void {
       if (document.readyState !== 'loading' && now - noBoxSince > 3000) {
         status = 'no-box';
         // Lists, settings and the like have no chat. There, the guard warns once the person starts writing.
-        if (adapter.isChat(new URL(location.href))) layer.noBox();
+        if (!session.off && adapter.isChat(new URL(location.href))) layer.noBox();
       }
     }
 
@@ -97,7 +108,7 @@ function start(adapter: SiteAdapter): void {
     if (found.length) {
       sentAt = 0;
       layer.clearNotice('no-replies');
-    } else if (sentAt && now - sentAt > NO_REPLY && session.entries().length && !(box && adapter.isAnswering(box))) {
+    } else if (!session.off && sentAt && now - sentAt > NO_REPLY && session.entries().length && !(box && adapter.isAnswering(box))) {
       sentAt = 0;
       layer.notice('no-replies', 'We cannot find the replies on this page',
         `If ${adapter.name} has answered, your real details will not show in its reply. The page may have a new design.`);
@@ -130,7 +141,11 @@ function start(adapter: SiteAdapter): void {
   schedule();
 
   chrome.runtime.onMessage.addListener((message: unknown, _sender, reply: (s: PageStatus) => void) => {
-    if (message === 'status') reply({ state: status, site: adapter.name });
+    const ask = message as Ask;
+    if (ask !== 'status' && ask !== 'turn-on' && ask !== 'turn-off') return;
+    if (ask !== 'status') turn(ask === 'turn-on');
+    else sync();
+    reply({ state: session.off && status !== 'broken' ? 'off' : status, site: adapter.name });
   });
 }
 

@@ -13,7 +13,7 @@ Hides private details before your text reaches ChatGPT, Gemini or Claude, and pu
 Two forms share one engine:
 
 - **Website**, made for phones: paste text or add a PDF, copy the safe text, paste the reply back.
-- **Chrome extension** for laptops: works by itself in ChatGPT, Gemini and Claude. Type and press Enter: private details it finds are hidden on the way out and shown again in the reply. A switch makes it ask you first.
+- **Chrome extension** for laptops: works by itself in ChatGPT, Gemini and Claude. Type and press Enter: private details it finds are hidden on the way out and shown again in the reply. You can turn it off in chats where you do not need it, or make it ask you first.
 
 It looks for Aadhaar, PAN, phone numbers, cards, UPI IDs, email, IFSC, bank account numbers, passwords and PINs, one-time codes, names and addresses, in English, Hindi and Hindi-English.
 

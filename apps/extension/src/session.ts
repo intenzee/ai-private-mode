@@ -7,6 +7,8 @@ export class Session {
   private vault: Vault = createVault();
   private id: string | null = null;
   private sent = false;
+  /** Chats where the person turned hiding off. In memory only, so a reload turns it on again. */
+  private offIn = new WeakSet<Vault>();
   /** Goes up whenever remembered results stop being valid. */
   version = 0;
 
@@ -30,6 +32,12 @@ export class Session {
   startOver(): void {
     this.vault = createVault();
     this.sent = false;
+    this.version++;
+  }
+
+  get off(): boolean { return this.offIn.has(this.vault); }
+  turn(on: boolean): void {
+    if (on) this.offIn.delete(this.vault); else this.offIn.add(this.vault);
     this.version++;
   }
 
