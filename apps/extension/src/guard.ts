@@ -1,7 +1,8 @@
 /** Stands between the person and the site's send action. */
 import type { SiteAdapter } from './adapters.ts';
 import { approve, fillBox, gate, insertText, isApproved, pressSend, readBox, repeatEnter, sameText, saveCaret } from './box.ts';
-import { stillShowing, type Inspect, type Inspection } from './hide.ts';
+import type { Detection } from '@pm/kit';
+import { piecesToHide, stillShowing, toItems, type Inspect, type Inspection } from './hide.ts';
 import type { Session } from './session.ts';
 import type { Choice, Layer } from './ui/layer.ts';
 
@@ -10,6 +11,8 @@ export interface GuardParts {
   session: Session;
   inspect: Inspect;
   layer: Layer;
+  /** True if the person wants the card. Otherwise everything found is hidden without asking. */
+  asks(): Promise<boolean>;
   /** Brings the session in line with the page, before every use. */
   sync(): void;
   onReplySoon(): void;
@@ -17,7 +20,7 @@ export interface GuardParts {
 
 type Hidden = Extract<Choice, { do: 'hide' }>;
 
-export function installGuard({ adapter, session, inspect, layer, sync, onReplySoon }: GuardParts): { openPrivateBox(): Promise<void> } {
+export function installGuard({ adapter, session, inspect, layer, asks, sync, onReplySoon }: GuardParts): { openPrivateBox(): Promise<void> } {
   let busy: 'sending' | 'filling' | null = null;
   /** A send that was asked for while text was still being put in the box. It runs right after. */
   let queued: Event | null = null;
@@ -33,6 +36,14 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
     const found = await inspect(text);
     if (found.ok && !found.detections.length) clean = { text, version };
     return found;
+  }
+
+  /** The same answer as the card gives when nothing is unticked. */
+  function hideAll(text: string, detections: Detection[]): Hidden {
+    const keyOf = session.matcher();
+    const items = toItems(detections, keyOf);
+    const pieces = piecesToHide(text, detections, keyOf, items);
+    return { do: 'hide', source: text, pieces, text: session.preview(text, pieces).text, items };
   }
 
   /** Decides about one attempt to send. Returns without touching the event only if the text is known to have nothing to hide. */
@@ -73,11 +84,14 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
         if (e.type === 'keydown') { approve(text); repeatEnter(box, e as KeyboardEvent); } else await send(box, text);
         return;
       }
-      const choice = found.ok ? await layer.review('send', text, found.detections) : await layer.failed('send', found.message);
+      const auto = found.ok && !await asks();
+      if (auto && readBox(box) !== text) continue;
+      const choice = !found.ok ? await layer.failed('send', found.message)
+        : auto ? hideAll(text, found.detections) : await layer.review('send', text, found.detections);
       if (choice.do === 'retry') continue;
       if (choice.do === 'edit') { box.focus(); return; }
       if (choice.do === 'raw') { await send(box, text); return; }
-      if (await fill(box, text, choice)) await send(box, choice.text, choice);
+      if (await fill(box, text, choice) && await send(box, choice.text, choice) && auto) layer.hid(choice.items);
       return;
     }
   }
@@ -95,7 +109,7 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
     return good;
   }
 
-  async function send(box: HTMLElement, text: string, choice?: Hidden): Promise<void> {
+  async function send(box: HTMLElement, text: string, choice?: Hidden): Promise<boolean> {
     left();
     const result = await pressSend(adapter, box, (now) => sameText(now, text) && (!choice || !stillShowing(now, choice.items).length));
     if (result === 'changed') {
@@ -103,6 +117,7 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
     } else if (result === 'stuck') {
       layer.notice('stuck', 'Your message may not have been sent', 'It still seems to be in the message box. Look at it, then press send yourself.');
     }
+    return result === 'sent';
   }
 
   async function handlePaste(box: HTMLElement, text: string): Promise<void> {
@@ -110,8 +125,9 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
     for (;;) {
       const found = await check(text);
       let choice: Choice = { do: 'raw' };
+      const auto = found.ok && !await asks();
       if (!found.ok) choice = await layer.failed('paste', found.message);
-      else if (found.detections.length) choice = await layer.review('paste', text, found.detections);
+      else if (found.detections.length) choice = auto ? hideAll(text, found.detections) : await layer.review('paste', text, found.detections);
       if (choice.do === 'retry') continue;
       if (choice.do === 'edit') { box.focus(); return; }
       if (choice.do === 'raw') { await insertText(box, text, caret); return; }
@@ -120,7 +136,7 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
         layer.notice('paste', 'Nothing was pasted', 'We could not make a safe version of this text.');
       } else if (!await insertText(box, safe, caret)) {
         layer.notice('paste', 'Check the message box', 'We pasted the safe version, but cannot see it in the box. The site may have turned it into an attachment.');
-      }
+      } else if (auto) layer.hid(choice.items);
       return;
     }
   }
@@ -208,7 +224,8 @@ export function installGuard({ adapter, session, inspect, layer, sync, onReplySo
     const el = e.target;
     if (!(el instanceof HTMLTextAreaElement || (el instanceof HTMLElement && el.isContentEditable))) return;
     const box = adapter.findBox();
-    if (!box || box === el || box.contains(el) || warned.has(el)) return;
+    if (!box) { layer.noBox(); return; }
+    if (box === el || box.contains(el) || warned.has(el)) return;
     warned.add(el);
     layer.notice('other-box', 'This box is not checked', 'Private mode only checks the main message box. Anything you type in this other box goes to the site as it is.');
   });

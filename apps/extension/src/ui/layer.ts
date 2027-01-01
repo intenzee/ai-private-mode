@@ -33,8 +33,13 @@ export class Layer {
   private needs: Needs;
   private notices = h('div', { class: 'notices', role: 'alert' });
   private shown = new Map<string, HTMLElement>();
+  /** Standing warnings the person has closed on this page. */
+  private closed = new Set<string>();
   private pill = h('button', { type: 'button', class: 'pill', hidden: true, title: 'Write here first. The site only gets the version you approve.' });
   private pillText = h('span', {}, 'Private box');
+  private said = h('div', { class: 'unseen', role: 'status' });
+  private flash = '';
+  private flashing: ReturnType<typeof setTimeout> | undefined;
   private finish: ((c: Choice) => void) | null = null;
   private draft = '';
   private cancel = () => this.finish?.({ do: 'edit' });
@@ -49,7 +54,7 @@ export class Layer {
     path.setAttribute('d', 'M3.5 7.5h9v6h-9zM5.5 7.5V5a2.5 2.5 0 0 1 5 0v2.5');
     lock.append(path);
     this.pill.append(lock, this.pillText);
-    this.root.body.append(pressable(this.pill, onPrivateBox), this.notices);
+    this.root.body.append(pressable(this.pill, onPrivateBox), this.said, this.notices);
   }
 
   /** Puts the layer on the page, or back on it if the site removed it. */
@@ -71,15 +76,37 @@ export class Layer {
   }
 
   /** Shown while a message is held and no card is open, so a slow check does not look like nothing. */
-  working(on: boolean): void { this.pillText.textContent = on && !this.finish ? 'Checking your message…' : 'Private box'; }
+  working(on: boolean): void { this.pillText.textContent = on && !this.finish ? 'Checking your message…' : this.flash || 'Private box'; }
+
+  /** After hiding without asking: says for a moment what kinds of detail were hidden, never the details. */
+  hid(items: Item[]): void {
+    const kinds = [...new Set(items.map((i) => PII_LABELS[i.type]))];
+    const more = kinds.length > 3 ? ` and ${kinds.length - 3} more` : '';
+    const show = (text: string) => {
+      this.flash = text;
+      this.said.textContent = text;
+      this.pill.classList.toggle('did', !!text);
+      this.working(false);
+    };
+    show(`${items.length} hidden: ${kinds.slice(0, 3).join(', ')}${more}`);
+    clearTimeout(this.flashing);
+    this.flashing = setTimeout(() => show(''), 6000);
+  }
 
   notice(id: string, title: string, text: string): void {
     if (this.shown.has(id)) return;
     const close = h('button', { type: 'button', class: 'small' }, 'OK');
-    const el = h('div', { class: 'warning notice' }, h('div', {}, h('strong', {}, title), text), pressable(close, () => this.clearNotice(id)));
+    const el = h('div', { class: 'warning notice' }, h('div', {}, h('strong', {}, title), text), pressable(close, () => { this.closed.add(id); this.clearNotice(id); }));
     this.shown.set(id, el);
     this.notices.append(el);
   }
+  /** For a warning about the page itself, which is checked again every second. Once closed, it stays closed on this page. */
+  standing(id: string, title: string, text: string): void { if (!this.closed.has(id)) this.notice(id, title, text); }
+  noBox(): void {
+    this.standing('no-box', 'Private mode is not protecting this page', 'We cannot find the message box here. Nothing you type on this page will be checked.');
+  }
+  /** Another page was opened, so its warnings count again. */
+  newPage(): void { this.closed.clear(); }
   clearNotice(id: string): void {
     this.shown.get(id)?.remove();
     this.shown.delete(id);

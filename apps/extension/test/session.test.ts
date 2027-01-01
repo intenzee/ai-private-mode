@@ -44,3 +44,11 @@ describe('chat addresses', () => {
   });
   it('knows no other site', () => expect(adapterFor('example.com')).toBeNull());
 });
+
+describe('pages that should have a message box', () => {
+  it.each([
+    ['chatgpt.com', '/', true], ['chatgpt.com', '/c/abc', true], ['chatgpt.com', '/g/g-1/project', true], ['chatgpt.com', '/gpts', false], ['chatgpt.com', '/library', false],
+    ['gemini.google.com', '/app', true], ['gemini.google.com', '/u/1/app/abc', true], ['gemini.google.com', '/gems/view', false],
+    ['claude.ai', '/new', true], ['claude.ai', '/chat/abc', true], ['claude.ai', '/project/abc', true], ['claude.ai', '/projects', false], ['claude.ai', '/artifacts', false], ['claude.ai', '/settings/profile', false],
+  ])('%s%s: %s', (host, path, yes) => expect(adapterFor(host)!.isChat(new URL(`https://${host}${path}`))).toBe(yes));
+});

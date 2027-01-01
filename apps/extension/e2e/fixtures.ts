@@ -21,6 +21,12 @@ export const SITES: Site[] = [
   { name: 'Claude', url: 'https://claude.ai/new', file: 'claude.html', box: '[data-testid=chat-input]', send: '[aria-label="Send message"]', reply: '.font-claude-response', chat: /\/chat\/sample-/ },
 ];
 export const [CHATGPT, LIGHT, GEMINI, CLAUDE] = SITES as [Site, Site, Site, Site];
+/** Newer page designs, which change how replies are marked. */
+export const NEW_DESIGNS: Site[] = [
+  { ...CHATGPT, name: 'ChatGPT new', file: 'chatgpt-new.html', reply: '[data-markdown-text-style]' },
+  { ...GEMINI, name: 'Gemini new', file: 'gemini-react.html', reply: '[data-model-response-turn-id]' },
+  { ...CLAUDE, name: 'Claude new', file: 'claude-new.html', reply: '.standard-markdown' },
+];
 export const UNKNOWN: Site = { ...CHATGPT, name: 'Unrecognised', file: 'unrecognised.html', box: '.brand-new-input' };
 
 /** As strict as the real sites or stricter, so the interface is shown to work under such rules. */
@@ -56,9 +62,12 @@ export interface Chat {
   expectNoLeak(...secrets: string[]): void;
 }
 
-interface Options { shipped?: boolean; dark?: boolean; init?: () => void; path?: string; }
+interface Options {
+  /** Show the card first. On here by default, although the extension itself starts out automatic. */
+  ask?: boolean;
+  shipped?: boolean; dark?: boolean; init?: () => void; path?: string; }
 
-interface Browsers { get(dir: string): Promise<{ context: BrowserContext; traffic: SeenRequest[] }>; strays: string[]; }
+interface Browsers { get(dir: string): Promise<{ context: BrowserContext; traffic: SeenRequest[]; popup: Page }>; strays: string[]; }
 
 export const test = base.extend<{ open: (site: Site, options?: Options) => Promise<Chat> }, { browsers: Browsers }>({
   // One browser per worker and build. Each test gets its own page, and the extension keeps nothing between pages.
@@ -80,7 +89,10 @@ export const test = base.extend<{ open: (site: Site, options?: Options) => Promi
         strays.push(route.request().url());
         return route.abort();
       });
-      return { context, traffic };
+      // Kept open in the background, to change the setting the way the popup does.
+      const popup = await context.newPage();
+      await popup.goto(`chrome-extension://${extensionId(dir)}/popup.html`);
+      return { context, traffic, popup };
     };
     await use({
       strays,
@@ -96,8 +108,9 @@ export const test = base.extend<{ open: (site: Site, options?: Options) => Promi
   open: async ({ browsers }, use) => {
     const pages: Page[] = [];
     browsers.strays.length = 0;
-    await use(async (site, { shipped = false, dark = false, init, path } = {}) => {
-      const { context, traffic } = await browsers.get(shipped ? SHIPPED : TEST_BUILD);
+    await use(async (site, { ask = true, shipped = false, dark = false, init, path } = {}) => {
+      const { context, traffic, popup } = await browsers.get(shipped ? SHIPPED : TEST_BUILD);
+      await popup.evaluate((on) => (on ? chrome.storage.local.set({ ask: true }) : chrome.storage.local.clear()), ask);
       traffic.length = 0;
       const posted: string[] = [];
       const origin = new URL(site.url).origin;

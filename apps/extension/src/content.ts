@@ -4,6 +4,7 @@ import { adapterFor, type SiteAdapter } from './adapters.ts';
 import { readBox } from './box.ts';
 import { installGuard } from './guard.ts';
 import { createInspector } from './hide.ts';
+import { followMode } from './mode.ts';
 import { Replies } from './replies.ts';
 import { Session } from './session.ts';
 import type { PageStatus } from './status.ts';
@@ -23,6 +24,9 @@ function testEngine(real: Engine): Engine {
   };
 }
 
+/** How long to wait for a first reply before saying that none can be found. */
+const NO_REPLY = __PM_TEST__ ? 2500 : 30_000;
+
 function start(adapter: SiteAdapter): void {
   installShield();
   const session = new Session();
@@ -38,12 +42,15 @@ function start(adapter: SiteAdapter): void {
   /** When a chat without its own address lost all its messages. */
   let emptySince = 0;
   let hadReplies = false;
+  /** When a message was last sent without any reply being found since. */
+  let sentAt = 0;
   const sync = () => {
     if (session.visit(adapter.conversationId(new URL(location.href)))) { changedAt = Date.now(); hadReplies = false; }
   };
-  const guard = installGuard({ adapter, session, inspect, layer, sync, onReplySoon: () => schedule() });
+  const guard = installGuard({ adapter, session, inspect, layer, asks: followMode(), sync, onReplySoon: () => { sentAt ||= Date.now(); schedule(); } });
 
   let status: PageStatus['state'] = 'starting';
+  let path = location.pathname;
   let noBoxSince = 0;
   let noSendSince = 0;
 
@@ -51,6 +58,12 @@ function start(adapter: SiteAdapter): void {
     layer.attach();
     sync();
     const now = Date.now();
+    if (path !== location.pathname) {
+      path = location.pathname;
+      noBoxSince = 0;
+      layer.clearNotice('no-box');
+      layer.newPage();
+    }
     const box = adapter.findBox();
     if (box) {
       noBoxSince = 0;
@@ -63,7 +76,7 @@ function start(adapter: SiteAdapter): void {
       noSendSince = missing ? noSendSince || now : 0;
       if (missing && now - noSendSince > 1500) {
         status = 'no-send';
-        layer.notice('no-send', 'Private mode cannot find the send button',
+        layer.standing('no-send', 'Private mode cannot find the send button',
           'If you click send, your message will not be checked. Press Enter to send instead, or use the Private box.');
       } else if (!missing) {
         status = 'on';
@@ -74,13 +87,21 @@ function start(adapter: SiteAdapter): void {
       noBoxSince ||= now;
       if (document.readyState !== 'loading' && now - noBoxSince > 3000) {
         status = 'no-box';
-        layer.notice('no-box', 'Private mode is not protecting this page',
-          'We cannot find the message box here. Nothing you type on this page will be checked.');
+        // Lists, settings and the like have no chat. There, the guard warns once the person starts writing.
+        if (adapter.isChat(new URL(location.href))) layer.noBox();
       }
     }
 
     const found = adapter.findReplies();
     replies.update(found, now - changedAt > 1000);
+    if (found.length) {
+      sentAt = 0;
+      layer.clearNotice('no-replies');
+    } else if (sentAt && now - sentAt > NO_REPLY && session.entries().length && !(box && adapter.isAnswering(box))) {
+      sentAt = 0;
+      layer.notice('no-replies', 'We cannot find the replies on this page',
+        `If ${adapter.name} has answered, your real details will not show in its reply. The page may have a new design.`);
+    }
     if (found.length) { hadReplies = true; emptySince = 0; }
     else if (hadReplies && session.hasSent) {
       // A new chat can start without the address changing. Wait a little, as sites redraw.
@@ -95,7 +116,7 @@ function start(adapter: SiteAdapter): void {
       timer = undefined;
       try { look(); } catch {
         status = 'broken';
-        layer.notice('broken', 'Private mode is not working on this page', 'Something went wrong. Treat this page as not protected, and reload it.');
+        layer.standing('broken', 'Private mode is not working on this page', 'Something went wrong. Treat this page as not protected, and reload it.');
       }
     }, 100);
   }

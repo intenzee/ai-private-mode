@@ -14,6 +14,8 @@ export interface SiteAdapter {
   /** The frame around the message box, its buttons included. */
   composer(box: HTMLElement): Element;
   findReplies(): HTMLElement[];
+  /** True if a page at this address should have a message box. */
+  isChat(url: URL): boolean;
   /** Null for a new chat that has no address of its own yet. */
   conversationId(url: URL): string | null;
 }
@@ -26,6 +28,7 @@ interface SiteConfig {
   composer: string;
   replies: string[];
   conversation: RegExp;
+  chat: RegExp;
 }
 
 function makeAdapter(c: SiteConfig): SiteAdapter {
@@ -51,6 +54,7 @@ function makeAdapter(c: SiteConfig): SiteAdapter {
       }
       return [];
     },
+    isChat: (url) => c.chat.test(url.pathname),
     conversationId(url) {
       const id = c.conversation.exec(url.pathname)?.[1];
       // ChatGPT can use a temporary address, /c/WEB:..., until the real one is known.
@@ -81,12 +85,16 @@ const chatgpt = makeAdapter({
   stop: STOP,
   composer: 'form',
   replies: [
+    // In use since September 2026.
+    '[data-markdown-text-style="assistant-message"]',
     '[data-message-author-role="assistant"] .markdown',
     '[data-message-author-role="assistant"]',
     '[data-turn="assistant"] .markdown',
     '[role="region"][aria-label="Conversation"] .markdown',
+    '[data-chatgpt-search-unit-key$=":assistant"]',
   ],
   conversation: /\/c\/([^/]+)/,
+  chat: /^\/(?:$|c\/|g\/)/,
 });
 
 const gemini = makeAdapter({
@@ -106,8 +114,13 @@ const gemini = makeAdapter({
   ],
   stop: STOP,
   composer: 'input-area-v2, .input-area-container, input-container, form',
-  replies: ['model-response message-content .markdown', 'model-response message-content', 'message-content .markdown', 'model-response'],
+  replies: [
+    'model-response message-content .markdown', 'model-response message-content', 'message-content .markdown', 'model-response',
+    // A second page design, seen since December 2026.
+    'section[data-test-id="model-response"] [data-model-response-turn-id]', 'section[data-test-id="model-response"]',
+  ],
   conversation: /^(?:\/u\/\d+)?\/(?:app|gem\/[^/]+)\/([^/]+)/,
+  chat: /^(?:\/u\/\d+)?\/(?:app|gem)(?:\/|$)/,
 });
 
 const claude = makeAdapter({
@@ -127,8 +140,14 @@ const claude = makeAdapter({
   ],
   stop: STOP,
   composer: 'fieldset, form',
-  replies: ['.font-claude-response', '[data-is-streaming] .font-claude-message', '[data-is-streaming]', '.font-claude-message'],
+  replies: [
+    // In use since October 2026.
+    ...['[data-testid="assistant-message"]', '[data-cds="AssistantMessage"]', '[data-is-streaming]']
+      .map((turn) => `${turn} .standard-markdown, ${turn} .progressive-markdown`),
+    '.font-claude-response', '[data-is-streaming] .font-claude-message', '[data-is-streaming]', '.font-claude-message',
+  ],
   conversation: /^\/chat\/([^/]+)/,
+  chat: /^\/(?:$|new$|chat\/|project\/)/,
 });
 
 export function adapterFor(host: string): SiteAdapter | null {

@@ -207,7 +207,8 @@ test.describe('the shipped build', () => {
 
   test('asks for nothing beyond the three sites', () => {
     const m = JSON.parse(read('manifest.json')) as chrome.runtime.ManifestV3;
-    expect(m.permissions).toBeUndefined();
+    // Only for the "ask me first" choice. Chrome shows no warning for it.
+    expect(m.permissions).toEqual(['storage']);
     expect(m.host_permissions).toBeUndefined();
     expect(m.optional_permissions).toBeUndefined();
     expect(m.web_accessible_resources).toBeUndefined();

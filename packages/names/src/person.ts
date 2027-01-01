@@ -73,6 +73,11 @@ ramayan ramayana mahabharat mahabharata gita purana katha mythology epic saint s
 क्रिकेट शतक बल्लेबाज गेंदबाज कप्तान मैच फिल्म फिल्में गाना गाने गीत अभिनेता गायक दोहा दोहे कविताएं कवि शायरी ग़ज़ल गजल भजन निबंध भाषण जीवनी इतिहास मुगल साम्राज्य सम्राट युद्ध रामायण महाभारत पुराण कथा पौराणिक संत मंदिर चालीसा उपन्यास
 लेखक चुनाव मंत्री राजनीति स्वतंत्रता आंदोलन`);
 const PERSONAL = set('i my our us mujhe mera meri mere mujhse hamara hamari hamare hume मुझे मेरा मेरी मेरे मैं मैंने हमारा हमारे हमारी हमें');
+/** Names that, in lower case after "I am" or "my friend is", more often say what someone is like. */
+const DESCRIBES = set(`simple lucky lovely lovey deep hope faith frank holy sweet golden noble tiny shiny rusty viral vital virgin danish rock stone solo sole gray ever tame
+tender sonic mini king queen princess baby angel diamond gem gems jewel star legend justice game music karma rain moon ocean candy mango sundar sunder komal anmol uttam nirmal madhur
+china israel kenya paris georgia asia france iman max miles til along chance tip win winter summer spring autumn season merit cherry honey pearl gold storm`);
+
 const NAME_HEADER = /^["'*\s]*(?:full |customer |client |guest |tenant |employee |student |patient |member |staff |contact |candidate )?(?:names?|guests?|tenants?|customers?|employees?|students?|patients?|members?|candidates?|naam|नाम)["'*\s]*$/i;
 
 interface Found { from: number; to: number; confidence: number }
@@ -295,7 +300,37 @@ export function findPeople(text: string): Detection[] {
         const single = head.shape === 'cap' && !head.place && (says || ((opener || t.lower !== 'is') && endsHere(to)));
         if (lv === 2 || (lv === 1 && (to > from || isCased(head))) || (isCased(head) && to > from)) add(from, to, 0.85);
         else if (single) add(from, to, UNSURE);
+        // "i am dev", "main raj hu": a known name in lower case that is also an everyday word.
+        else if (lv === 1 && to === from && head.first > 0 && !DESCRIBES.has(head.lower)) {
+          const follows = tokens[to + 1]?.lower ?? '';
+          const hindi = t.lower === 'main' || t.lower === 'mai' || t.lower === 'मैं';
+          if (hindi ? /^(?:hu|hoon|hun|bol|हूं|हूँ|हु|बोल)$/.test(follows) && gap(to) === ' '
+            : endsHere(to) && (t.lower !== 'is' || opener || says || !isRarelyPerson(head.key))) add(from, to, UNSURE);
+        }
       }
+    }
+
+    // "call me dev"
+    if (t.lower === 'me' && /^(?:call|calls|called)$/.test(prev?.lower ?? '') && next && after === ' ') {
+      const to = nameFrom(i + 1, true);
+      const lv = to >= 0 ? known(i + 1, to) : 0;
+      if (to >= 0 && (lv > 0 || !next.place) && (lv === 2 || (endsHere(to) && (isCased(next) || (lv === 1 && !DESCRIBES.has(next.lower)))))) add(i + 1, to, UNSURE);
+    }
+
+    // "my friend is dev"
+    if (t.lower === 'is' && prev && RELATIONS.has(prev.lower) && next && after === ' ' && [i - 2, i - 3].some((k) => MINE.has(tokens[k]?.lower ?? ''))) {
+      const to = nameFrom(i + 1, true);
+      const lv = to >= 0 ? known(i + 1, to) : 0;
+      if (lv > 0 && endsHere(to) && !figure(i + 1) && !DESCRIBES.has(next.lower)) add(i + 1, to, UNSURE);
+    }
+
+    // "dev is my friend", "dev mera dost hai"
+    const isMy = /^(?:is|was)$/.test(t.lower) && /^(?:my|our)$/.test(next?.lower ?? '') && [i + 2, i + 3].some((k) => RELATIONS.has(tokens[k]?.lower ?? '') || ROLES.has(tokens[k]?.lower ?? ''));
+    const meraHai = MINE.has(t.lower) && RELATIONS.has(next?.lower ?? '') && /^(?:hai|h|tha|thi|है|था|थी)$/.test(tokens[i + 2]?.lower ?? '');
+    if ((isMy || meraHai) && prev && gap(i - 1) === ' ' && level(prev) > 0 && !prev.stop && !prev.glued && !prev.brand && !DESCRIBES.has(prev.lower) && !GODS.has(prev.lower)) {
+      let start = i - 1;
+      while (start > 0 && i - start < MAX_WORDS && joined(start - 1) && level(tokens[start - 1]!) > 0 && !tokens[start - 1]!.stop && !tokens[start - 1]!.glued) start--;
+      if (!figure(start)) add(start, i - 1, UNSURE);
     }
 
     // S/o, D/o, W/o, C/o, son of

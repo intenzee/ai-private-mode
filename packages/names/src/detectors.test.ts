@@ -176,6 +176,28 @@ describe('names', () => {
   ])('uses what surrounds an unknown or ordinary word: %j', (text, expected) => expect(people(text)).toEqual(expected));
 
   it.each([
+    ['i am dev', ['dev']],
+    ['hi i am raj and i live in pune', ['raj']],
+    ['i am jyoti from delhi', ['jyoti']],
+    ['myself kiran', ['kiran']],
+    ['hi, this is dev', ['dev']],
+    ['call me dev', ['dev']],
+    ['call me Zorvan', ['Zorvan']],
+    ['my friend is dev', ['dev']],
+    ['dev is my friend', ['dev']],
+    ['dev sharma is my best friend', ['dev sharma']],
+    ['dev mera dost hai', ['dev']],
+    ['main raj bol raha hu', ['raj']],
+    ['मैं देव हूं', ['देव']],
+  ])('believes a plain introduction, even in lower case: %j', (text, expected) => expect(people(text)).toEqual(expected));
+
+  it.each([
+    'i am a dev', 'i am lucky', 'i am deep in debt', 'i am simple', 'i am star', 'my son is lucky', 'my wife is sweet', 'my boss is frank',
+    'main sundar hu', 'main khushi se aaya', 'call me later', 'call me back', 'call me Monday', 'hope is my friend', 'music is my friend',
+    'google is my friend', 'this is karma', 'this is puja time', 'this is game', 'i am dev ops lead', 'my friend is coming',
+  ])('does not take a description for a name: %j', (text) => expect(people(text)).toEqual([]));
+
+  it.each([
     'prem aur nafrat me kya fark hai', 'सूरज कब निकलता है और किरण क्या होती है', 'write to support', 'convert text to speech',
     'This is Excel. How do I sort?', 'This is Urgent', 'Hope and Joy are feelings', 'raja aur rani ne raj kiya', 'राजा ने रानी को बुलाया', 'call centre job',
     'Parcel from Delhi has not arrived', 'Radha and Krishna are worshipped together', 'Describe her role', 'Einstein changed his theory',

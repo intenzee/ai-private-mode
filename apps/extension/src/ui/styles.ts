@@ -88,6 +88,8 @@ textarea { display: block; flex: none; height: 150px; resize: vertical; }
   position: fixed; z-index: 2147483646; display: flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
   font-size: 13px; background: var(--bg); box-shadow: 0 2px 10px rgb(0 0 0 / .1);
 }
+.pill.did { background: var(--chip); color: var(--chip-text); border-color: transparent; }
+.unseen { position: fixed; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .pill svg { width: 13px; height: 13px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; }
 [hidden] { display: none !important; }
 

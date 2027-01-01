@@ -13,7 +13,7 @@ Hides private details before your text reaches ChatGPT, Gemini or Claude, and pu
 Two forms share one engine:
 
 - **Website**, made for phones: paste text or add a PDF, copy the safe text, paste the reply back.
-- **Chrome extension** for laptops: checks a message when you press send in ChatGPT, Gemini or Claude.
+- **Chrome extension** for laptops: works by itself in ChatGPT, Gemini and Claude. Type and press Enter: private details it finds are hidden on the way out and shown again in the reply. A switch makes it ask you first.
 
 It looks for Aadhaar, PAN, phone numbers, cards, UPI IDs, email, IFSC, bank account numbers, passwords and PINs, one-time codes, names and addresses, in English, Hindi and Hindi-English.
 
@@ -71,7 +71,7 @@ So expect about one name in six to be missed, and some addresses, one-time codes
 - No analytics, accounts, cookies or storage. Values live in memory until the tab closes.
 - The website's security policy makes the browser block every outgoing connection from the page.
 - The live site is hosted on Vercel, which can see that someone opened the page, as any host can. It never gets your text.
-- The extension asks for no extra permissions and runs only on the three AI sites.
+- The extension saves one thing, whether it should ask you before each message, and runs only on the three AI sites.
 - Tests record all traffic in a real browser and fail if a private value appears in it, even disguised (encoded, or with other separators). Another test fails if shipped code uses any of the known ways to send or store data.
 
 ## Tests
@@ -90,6 +90,7 @@ GitHub runs the tests on every push. Vercel publishes `main` at the same time, w
 
 - **Live sites:** on 1 January 2027 the extension was tried on the live, signed-out Gemini page, with sending blocked. It held the message, hid the number and pressed send. Real replies there, and the live ChatGPT and Claude sites, are **untested**. Sample pages for all three are hand-made imitations.
 - **The AI site can read its own message box while you type**, before anything is hidden. Use the extension's Private box, or the website, for anything sensitive.
+- **The extension sends without asking unless you turn on "Ask me before each message".** If it misses a detail, the AI gets it.
 - Photos, scans and voice are not checked. Attached files are not checked by the extension.
 - Only English and Devanagari letters. Tamil, Bengali and other scripts are not covered.
 - Tested only in Chromium. Safari, Firefox and real phones are untested.

@@ -40,6 +40,15 @@ const FORBIDDEN: [RegExp, string][] = [
   [/\bconsole\s*\.\s*\w+\s*\(/, 'console output'],
 ];
 
+/**
+ * The only storage allowed: the extension's one "ask me first" yes or no, in exactly these words.
+ * Any other use of storage, even in these two files, still fails.
+ */
+const ALLOWED: Record<string, string> = {
+  'apps/extension/src/mode.ts': 'chrome.storage.local.get(ASK)',
+  'apps/extension/src/popup.ts': 'chrome.storage.local.get(ASK)|chrome.storage.local.set({ [ASK]: box.checked })',
+};
+
 const shippedDirs = ['packages/core/src', 'packages/names/src', 'packages/kit/src', 'apps/web/src', 'apps/extension/src'];
 
 describe('shipped source has no way to send or store private text', () => {
@@ -48,8 +57,9 @@ describe('shipped source has no way to send or store private text', () => {
       .filter((f) => f.isFile() && /\.(ts|js|html)$/.test(f.name))
       .map((f) => join(f.parentPath, f.name)));
   it('finds source files to check', () => expect(files.length).toBeGreaterThan(5));
-  it.each(files.map((f) => [relative(root, f), f]))('%s', (_name, file) => {
-    const source = readFileSync(file, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
+  it.each(files.map((f) => [relative(root, f), f]))('%s', (name, file) => {
+    let source = readFileSync(file, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
+    for (const words of ALLOWED[name]?.split('|') ?? []) source = source.replace(words, '');
     expect(FORBIDDEN.filter(([re]) => re.test(source)).map(([, what]) => what)).toEqual([]);
   });
 });
