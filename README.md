@@ -17,6 +17,18 @@ Two forms share one engine:
 
 It looks for Aadhaar, PAN, phone numbers, cards, UPI IDs, email, IFSC, bank account numbers, passwords and PINs, one-time codes, names and addresses, in English, Hindi and Hindi-English.
 
+## Install the extension, free
+
+For Chrome on a computer. It takes about two minutes.
+
+1. Download **[private-mode.zip](https://github.com/intenzee/ai-private-mode/releases/latest/download/private-mode.zip)** and unzip it (double-click on a Mac, right-click and **Extract All** on Windows).
+2. Move the unzipped folder somewhere you will keep it. Chrome uses it from there, so do not delete it.
+3. Open `chrome://extensions` in Chrome and turn on **Developer mode**, top right.
+4. Click **Load unpacked** and choose the unzipped folder.
+5. Reload any ChatGPT, Gemini or Claude tabs that are open.
+
+Try it with a made-up phone number first. This is an early version, and it has had little testing on the real sites. Chrome may remind you about developer mode, because the extension is not from its store. It does not update by itself: for a new version, download it again, replace the folder, and click the reload arrow on `chrome://extensions`.
+
 ## Run it yourself
 
 You need Node 22.18 or newer. In this folder:
@@ -96,6 +108,6 @@ GitHub runs the tests on every push. Vercel publishes `main` at the same time, w
 - Tested only in Chromium. Safari, Firefox and real phones are untested.
 - Context can still identify you. Hiding a name does not hide a rare illness in a small town.
 - The name is a working title, and no licence has been chosen yet.
-- The extension is not in the Chrome Web Store. You have to build and load it yourself. The package and listing text are ready in [apps/extension/store](apps/extension/store/LISTING.md).
+- The extension is not in the Chrome Web Store. You have to install it by hand, and it does not update by itself. The package and listing text are ready in [apps/extension/store](apps/extension/store/LISTING.md).
 
 More detail: [engine](packages/core/README.md), [names](packages/names/README.md), [website](apps/web/README.md), [extension](apps/extension/README.md), [accuracy](eval/README.md).

@@ -6,6 +6,8 @@ Hides private details in a message before it goes to ChatGPT, Gemini or Claude, 
 
 ## Load it
 
+To only use it, follow the [install steps](../../README.md#install-the-extension-free). To build it from the code:
+
 1. In the project folder, run `npm run build -w @pm/extension`. This writes `apps/extension/dist`.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and pick `apps/extension/dist`.
