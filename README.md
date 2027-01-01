@@ -84,7 +84,7 @@ So expect about one name in six to be missed, and some addresses, one-time codes
 | `npm run check` | Everything |
 | `LIVE_URL=https://ai-private-mode.vercel.app npm run e2e:web` | The same browser tests, run against the live site |
 
-GitHub runs the tests on every push. Vercel then publishes `main` with the security headers in [vercel.json](vercel.json), which a test keeps equal to the page's own policy.
+GitHub runs the tests on every push. Vercel publishes `main` at the same time, without waiting for them, with the security headers in [vercel.json](vercel.json), which a test keeps equal to the page's own policy.
 
 ## Limits
 
