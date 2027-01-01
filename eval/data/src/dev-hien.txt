@@ -1,0 +1,239 @@
+### hi-en | chat
+mera naam {{NAME|rohit saini}} hai, mera aadhaar number {{AADHAAR|4408 9127 365?}} hai, ek complaint letter likh do ration card wale office ke liye
+
+### hi-en | chat
+bhai mera upi id {{UPI|amanverma21@ybl}} hai usme 500 daal de, aur ek funny msg likh ke de isko bhejne ke liye
+
+### hi-en | bank problem
+Mere account {{ACCOUNT|33217765409}} se kal 2000 rupaye kat gaye bina kisi reason ke. Bank ko email kaise likhun?
+
+### hi-en | otp fraud
+kisi ne call karke OTP maanga, maine {{OTP|394827}} bata diya. ab kya karu jaldi batao
+
+### hi-en | otp chat
+otp aaya hai {{OTP|8043}} jaldi daal de warna expire ho jayega. isko english me polite bana do
+
+### hi-en | otp
+Amazon wala delivery boy code maang raha hai, code {{OTP|662190}} hai, dena safe hai kya?
+
+### hi-en | password
+mera facebook ka password {{PASSWORD|rani@bareilly5}} hai par login nahi ho raha, kya karun
+
+### hi-en | pin
+Papa ke ATM ka pin {{PASSWORD|2957}} hai, unko yaad nahi rehta, koi easy tarika batao yaad rakhne ka
+
+### hi-en | wifi
+ghar ka wifi password {{PASSWORD|sharmaji_ka_wifi}} hai, isko change kaise karte hai tplink me
+
+### hi-en | upi pin
+phonepe ka upi pin {{PASSWORD|590312}} tha maine bhai ko bata diya, ab change kaise karu
+
+### hi-en | card
+mera card number {{CARD|4375 5190 2836 114?}} hai aur cvv {{PASSWORD|902}}, payment fail ho raha hai baar baar, kyu?
+
+### hi-en | card
+SBI ka rupay card {{CARD|652174003398560?}} block karwana hai, mail likh do
+
+### hi-en | pan
+PAN card {{PAN|EJTPS6407N}} me naam galat hai, {{NAME|Sunil Kumr}} likha hai, sahi {{NAME|Sunil Kumar}} hai. correction ke liye application likho
+
+### hi-en | pan aadhaar
+mujhe pan {{PAN|AVFPM8812C}} ko aadhar {{AADHAAR|89123045776?}} se link karna hai, steps batao
+
+### hi-en | address
+Mera naya address hai {{ADDRESS|makan no 88, gali no 4, Shastri Nagar, Meerut 250004}}, aadhaar me update karne ka letter likho
+
+### hi-en | address
+Courier wale ko likho ki parcel {{ADDRESS|C-12, Ganga Vihar Colony, near Hanuman Mandir, Patna 800020}} pe bheje, phone {{PHONE|9334105572}}
+
+### hi-en | gaon address
+hamara ghar {{ADDRESS|gaon Dhanaura, post Siyana, jila Bulandshahr, UP 203412}} me hai. ye address english form me kaise likhe
+
+### hi-en | rent
+{{NAME|Mukesh}} ji mere makan malik hai, wo deposit 30000 wapas nahi de rahe. Unko strict but polite message likho
+
+### hi-en | school leave
+Meri beti {{NAME|Ishita Dubey}} ko viral fever hai, class teacher {{NAME|Mrs. Pinto}} ko leave application likhni hai 3 din ki. Regards me {{NAME|Archana Dubey}} likhna
+
+### hi-en | shaadi
+Shaadi ka card likhna hai: dulha {{NAME|Abhishek}}, dulhan {{NAME|Pallavi}}, 22 November, venue Hotel Clarks Jaipur. Hindi English mix me
+
+### hi-en | mother report
+mummy ki report hai, naam {{NAME|Savitri Ben Makwana}}, sugar 212, BP 150/95, kya karna chahiye diet me
+
+### hi-en | father name
+Papa ka naam {{NAME|Ghanshyam Prajapati}} hai aur mera naam {{NAME|Hitesh Prajapati}}. Caste certificate ke liye application banao
+
+### hi-en | phone
+mera number {{PHONE|8765340912}} band ho gaya, jio ko complaint likho ki 2 din se network nahi aa raha
+
+### hi-en | phone
+{{NAME|Salman}} bhai ka number {{PHONE|+91 7007 318 224}} pe call nahi lag raha, kya number band ho gaya ya block?
+
+### hi-en | email
+resume {{EMAIL|hr.desk@example.com}} pe bhejna hai, cover letter short me likh do. mera mail {{EMAIL|pooja.rawat95@example.com}} hai
+
+### hi-en | email
+mera email {{EMAIL|dinesh.solanki@example.com}} hack ho gaya hai lagta hai, recovery kaise kare
+
+### hi-en | account ifsc
+Paise is account me bhejna: {{ACCOUNT|917020034415567}}, IFSC {{IFSC|utib0001827}}, naam {{NAME|Parveen Bano}}. Isko proper format me likh do
+
+### hi-en | account ifsc
+account no. {{ACCOUNT|0612104000087654}} ifsc {{IFSC|IBKL0000612}} sahi lag raha hai ya kuch digit kam hai?
+
+### hi-en | ifsc
+bhai {{IFSC|KKBK0000958}} ye kaunsi branch ka ifsc hai
+
+### hi-en | upi
+galti se {{UPI|9528011467@axl}} pe 1500 bhej diye, wapas kaise milenge
+
+### hi-en | upi
+Kirane wale ka UPI {{UPI|guptastore.mathura@paytm}} hai, QR print karne ke liye text likh do
+
+### hi-en | upi bhim
+payment yaha karo {{UPI|farhan-alam@oksbi}}. Ye line shop ke poster ke liye sundar bana do
+
+### hi-en | police
+Thane me application deni hai. Main {{NAME|Ram Avtar Meena}}, pita {{NAME|Shri Kajod Meena}}, niwasi {{ADDRESS|ward no 12, Gangapur City, Sawai Madhopur, Rajasthan 322201}}. Meri bike chori ho gayi, number {{~|RJ25 SK 4471}}
+
+### hi-en | reminder
+{{NAME|Suraj}} ne 5000 udhaar liye the 3 mahine pehle, {{NAME|Suraj}} ko yaad dilane wala message likho
+
+### hi-en | friend
+mere dost ka naam {{NAME|Prem}} hai uske birthday ke liye shayari likho
+
+### hi-en | pf
+PF ka paisa atka hai. UAN {{~|101223894410}}, naam {{NAME|Sangeeta Bhoi}}, bank khata {{ACCOUNT|10894420035}} ifsc {{IFSC|SBIN0006721}}
+
+### hi-en | bijli bill
+Bijli ka bill zyada aaya hai 8400. Consumer {{NAME|Iqbal Ansari}}, mobile {{PHONE|6386 201 479}}. SDO ko complaint likho
+
+### hi-en | aadhaar
+Bachhe ka aadhaar {{AADHAAR|2746 5503 918?}} hai uska biometric update 5 saal pe karna hota hai kya
+
+### hi-en | aadhaar typo
+aadhaar no {{AADHAAR!|4408 9127 36}} dal raha hu par error aa raha hai
+
+### hi-en | loan agent
+Loan agent {{NAME|Tarun Bisht}} bol raha hai {{OTP|117 905}} OTP de do, kya ye fraud hai?
+
+### hi-en | society notice
+Notice likho: Flat {{ADDRESS|A-402, Shanti Apartment, Vesu, Surat}} wale {{NAME|Mr. Chirag Lakhani}} ne 4 mahine se maintenance nahi diya
+
+### hi-en | caps
+MERA NAAM {{NAME|SHABNAM PARVEEN}} HAI MERA MOBILE {{PHONE|9110347765}} CHORI HO GAYA FIR KAISE KARE
+
+### hi-en | gst
+Bill banao: customer {{NAME|Jagdish Rathi}}, {{ADDRESS|shop no 14, Loha Mandi, Agra 282002}}, 20 kg sariya, rate 62
+
+### hi-en | harmless recipe
+bhai rajma chawal ki easy recipe batao 2 logo ke liye, cooker me kitni seeti lagani hai
+
+### hi-en | harmless travel
+Delhi se Manali jane ka best time kya hai aur kharcha kitna aayega 3 din ka? budget 12000 hai
+
+### hi-en | harmless order
+mera order 408-7719023-5561147 abhi tak nahi aaya 10 din ho gaye, complaint kaise kare
+
+### hi-en | harmless password
+gmail ka password bhool gaya hu reset kaise kare bina phone number ke
+
+### hi-en | harmless otp
+OTP kabhi kisi ko nahi batana chahiye, is topic pe ek chhota awareness post likho
+
+### hi-en | harmless aadhaar
+aadhaar card me kitne digit hote hai aur pan card me kitne
+
+### hi-en | harmless exam
+UPSC ki taiyari 6 mahine me kaise kare? NCERT 6 se 12 tak padhna zaruri hai kya
+
+### hi-en | harmless film
+Shah Rukh Khan ki best 10 movies batao IMDb rating ke saath
+
+### hi-en | harmless maths
+25% of 48000 kitna hota hai aur 3 saal ka 8% simple interest 48000 pe
+
+### hi-en | harmless god
+Hanuman chalisa ka matlab simple hindi me samjhao, Ram aur Hanuman ki dosti pe bhi likho
+
+### hi-en | harmless place
+Nehru Place me laptop sasta milta hai ya Lajpat Nagar me
+
+### hi-en | harmless amount
+emi 14250 hai 36 months ki, total 513000 ho raha hai, foreclosure karna sahi hai?
+
+### hi-en | harmless khushi
+mujhe bahut khushi hui ye jaan kar, is line ko aur achhe se likho
+
+### hi-en | harmless suraj
+suraj kitne baje nikalta hai december me delhi me? kiran aur dhoop wali koi kavita bhi likho
+
+### hi-en | harmless cricket
+Kohli aur Rohit Sharma me se T20 me kiska strike rate better hai
+
+### hi-en | harmless mobile
+15000 ke andar best 5g phone batao, camera 50MP hona chahiye aur battery 6000mah
+
+### hi-en | harmless pin
+mere area ka pin code 226010 hai yaha zepto delivery karta hai kya
+
+### hi-en | harmless naam
+beti ke liye naam suggest karo jo 'S' se start ho aur uska matlab achha ho
+
+### hi-en | harmless train
+train 12951 aur 12953 me se kaunsi jaldi pahuchti hai mumbai se delhi
+
+### hi-en | harmless scheme
+PM Kisan yojana ki agli kist kab aayegi, 2000 rupaye aate hai na
+
+### hi-en | harmless ghar
+ghar ke paas nali jaam hai, nagar palika ko complaint kaise karte hai online
+
+### hi-en | harmless upi
+UPI se ek din me max kitna bhej sakte hai? limit 1 lakh hai kya
+
+### hi-en | pan batao
+ca ne pan manga hai, {{PAN|DHSPA4462R}} bhej du whatsapp pe? safe hai?
+
+### hi-en | pan do
+mera pan {{PAN|BQNPT0914E}} aur wife ka {{PAN|CMJPT6623H}} dono ka itr alag bharna padega kya
+
+### hi-en | aadhaar
+beta ka admission hai, aadhaar {{AADHAAR|7385 1620 992?}} aur mera aadhaar {{AADHAAR|48409771352?}} dono lagenge?
+
+### hi-en | card
+{{CARD|4539 7721 6400 185?}} ye card se international payment band karna hai, kaise hoga
+
+### hi-en | card
+naya card aaya hai {{CARD|6521-5088-1937-604?}}, pin kaise generate kare atm se
+
+### hi-en | account
+rent ka paisa {{ACCOUNT|040301512298}} me daalna, ifsc {{IFSC|ICIC0000403}}. is msg ko english me likho
+
+### hi-en | account
+passbook me khata sankhya {{ACCOUNT|2011104000123987}} aur ifsc {{IFSC|IBKL0002011}} likha hai, net banking kaise chalu karu
+
+### hi-en | ifsc
+{{IFSC|mahb0000583}} dala to bank name galat aa raha hai
+
+### hi-en | upi
+chai wale bhaiya ka {{UPI|8449027716@okbizaxis}} scan nahi ho raha, type karke bhej sakte hai kya?
+
+### hi-en | upi
+apna apna hissa {{UPI|tarunj@icici}} ya {{UPI|tarun.j@ybl}} pe bhejo. Group ke liye reminder msg banao
+
+### hi-en | otp
+flipkart ka otp {{OTP|572006}} delivery wale ko dena hai ya nahi
+
+### hi-en | otp
+login code {{OTP|3390}} aa gaya lekin app me box hi nahi dikh raha
+
+### hi-en | password
+hotstar id {{EMAIL|family.tv@example.com}} password {{PASSWORD|Ghar#4log}} , 4 log ek sath dekh sakte hai?
+
+### hi-en | harmless consumer
+consumer number 2210045518 ka bill kahan dekhu online
+
+### hi-en | harmless rate
+aaj 10 gram sona 98450 ka hai, 3 tola kitne ka hoga

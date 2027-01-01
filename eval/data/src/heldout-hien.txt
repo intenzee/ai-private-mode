@@ -1,0 +1,227 @@
+### hi-en | intro
+namaste, main {{NAME|kavita solanki}} bol rahi hu, mujhe ladies tailor ki shop ke liye pamphlet banwana hai
+
+### hi-en | pension
+Dadaji {{NAME|Bhanwar Lal Choudhary}} ki pension ruk gayi hai, khata number {{ACCOUNT|51100234478}}, aadhaar {{AADHAAR|6813 7705 249?}}. Bank ko application likh do
+
+### hi-en | otp
+abhi ek msg aaya: {{OTP|904132}} is your OTP. maine kuch kiya hi nahi, kisi ne mera account khola kya
+
+### hi-en | otp
+bhaiya OTP bhejo na. ye lo {{OTP|6650}} , ab ho gaya? isko formal english me likho
+
+### hi-en | otp
+ration ki dukaan pe OTP {{OTP|271835}} manga, diya to bola galat hai. kyu?
+
+### hi-en | otp
+verification code {{OTP|48 09 31}} daala par whatsapp nahi khul raha
+
+### hi-en | password
+insta ka pass {{PASSWORD|cutiepie_786}} bhai ne dekh liya, strong wala suggest karo
+
+### hi-en | password
+office laptop ka password {{PASSWORD|Diwali@Pune24}} hai, IT team ko mail likho ki reset kar de
+
+### hi-en | password
+mere email ka password hai {{PASSWORD|chotu12345}}, ye safe hai ya nahi
+
+### hi-en | pin
+card ka pin {{PASSWORD|1408}} rakha hai jo meri anniversary hai, badalna chahiye kya
+
+### hi-en | pin
+gpay me upi pin {{PASSWORD|771924}} galat bata raha hai 3 baar se
+
+### hi-en | card
+ye card number {{CARD|4189 0042 7735 916?}} kisi ne whatsapp pe bheja hai, kya ye asli hai
+
+### hi-en | card
+Mummy ka debit card {{CARD|508534662091007?}} ATM me fas gaya, bank ko letter likho
+
+### hi-en | card
+credit card no {{CARD|5322-7764-0198-233?}} ka bill 18,400 aaya jabki maine 9,000 hi kharch kiye
+
+### hi-en | pan
+Pan no. {{PAN|CKAPT5518E}} se do loan chal rahe hai jo maine liye hi nahi. cibil ko mail likho, naam {{NAME|Ankush Thakur}}
+
+### hi-en | pan
+bhai {{PAN|AJRPB2230Q}} ye pan card asli hai ya nakli kaise pata kare
+
+### hi-en | pan typo
+pan form me {{PAN!|CKAP5518E}} dala to error diya, kya galat hai
+
+### hi-en | aadhaar
+biwi ka aadhaar {{AADHAAR|35882064119?}} me surname change karna hai shaadi ke baad, {{NAME|Roshni Rawal}} se {{NAME|Roshni Joshi}}
+
+### hi-en | aadhaar
+Hotel wale ko aadhaar bhej diya {{AADHAAR|5260 9938 174?}}, koi misuse to nahi karega?
+
+### hi-en | address
+Mandir ke prasad ka parcel is pate pe bhejna hai: {{ADDRESS|E-44, Pratap Nagar, tonk road ke paas, Jaipur 302033}}. Dukan wale ko message likho
+
+### hi-en | address
+hum log {{ADDRESS|kothi no 231, sector 14, Sonipat}} me rehte hai, gate pe paani bhar jata hai, nagar nigam ko letter likho
+
+### hi-en | address
+Swiggy wala hamesha galat jagah jata hai. mera address {{ADDRESS|3rd floor, 19 Rani Bagh, opposite Kendriya Vidyalaya, Haldwani 263139}} hai, clear instruction likh do
+
+### hi-en | gaon
+hamare gaon ka address - {{ADDRESS|Vill. Barkheda, PO Sironj, Distt Vidisha, MP 464228}}. isko hindi me likh do
+
+### hi-en | rent agreement
+Kirayedar {{NAME|Shoaib Malik Ansari}} aur makan malik {{NAME|Urmila Gupta}} ke beech 11 mahine ka agreement banao, kiraya 7500
+
+### hi-en | boss
+Mere manager {{NAME|Siddharth}} sir chutti nahi dete. {{NAME|Siddharth}} sir ko aisa mail likho ki mana na kar paye
+
+### hi-en | doctor
+{{NAME|Dr. Lakshmi Narayan}} ne bola ki stent lagega, doosri raay leni chahiye kya? papa 64 saal ke hai
+
+### hi-en | dispute
+Mere chacha {{NAME|Raghunath Mahto}} ne zameen pe kabza kar liya. dada ka naam {{NAME|Late Sukhdeo Mahto}} tha. kanooni tarika batao
+
+### hi-en | love letter
+{{NAME|Muskan}} ke liye ek pyara sa sorry message likho, wo mujhse 2 din se naraz hai
+
+### hi-en | nickname
+mere bete {{NAME|Vihaan}} ka pehla din hai school me, tiffin me kya du
+
+### hi-en | caps
+SIR MAI {{NAME|RAJKUMAR PASWAN}} BIHAR SE HU MERA NUMBER {{PHONE|9162843305}} HAI NAUKRI CHAHIYE
+
+### hi-en | phone
+{{PHONE|7983 046 521}} se baar baar call aa raha hai lottery ka, police ko kaise complaint kare
+
+### hi-en | phone
+whatsapp karo {{PHONE|08829317746}} par. Is line ko tiffin service ke poster ke liye sahi karo
+
+### hi-en | phone
+Driver {{NAME|Jaggu}} ka no. {{PHONE|9588214063}} aur gaadi {{~|HR38 T 2209}}, isko family group me bhejne layak bana do
+
+### hi-en | email
+unko mail karna hai {{EMAIL|principal.dps@example.com}} pe ki TC jaldi de, mera {{EMAIL|farah_naaz@example.com}} cc me
+
+### hi-en | email
+{{EMAIL|gopal.seth1971@example.com}} isme spam bahut aate hai kaise band karu
+
+### hi-en | email list
+in dono ko invite likho: {{EMAIL|vandana@example.com}} , {{EMAIL|t.subbu@example.com}} . puja Sunday 11 baje hai
+
+### hi-en | upi
+mera paytm {{UPI|9193500274@paytm}} hai lekin paise nahi aaye, customer care ko kya likhu
+
+### hi-en | upi
+Dukan ka upi {{UPI|balajisweets.kota@ybl}} aur doosra {{UPI|q40881276@ybl}}, kaunsa use karu business ke liye
+
+### hi-en | upi
+yaar {{UPI|manu.rathore@axl}} pe 300 bhej diye screenshot dekh le. ye english me?
+
+### hi-en | account
+{{NAME|Reshma}} didi ke account me paise dalne hai: {{ACCOUNT|3980001500612274}}, ifsc {{IFSC|PUNB0398000}}. deposit slip kaise bhare
+
+### hi-en | account
+Khata no {{ACCOUNT|20433871906}} freeze ho gaya hai, IFSC {{IFSC|MAHB0001190}}, bank manager ko application likho
+
+### hi-en | account
+bank wale ne ifsc {{IFSC|ubin0553417}} diya, ac number {{ACCOUNT|553402010008841}}. dono match kar rahe hai kya
+
+### hi-en | ifsc
+mera ifsc {{IFSC|YESB0000271}} hai neft ke liye sahi hai na
+
+### hi-en | harmless train
+Patna se Bangalore ki train me waiting 45 hai sleeper me, confirm hoga kya?
+
+### hi-en | harmless order
+Meesho ka order 153388204417_1 return karna hai, size chhota hai
+
+### hi-en | harmless recipe
+ande ki curry bina tamatar ke kaise banaye, 15 minute me
+
+### hi-en | harmless password
+mobile ka pattern lock bhool gaya, data delete kiye bina khul sakta hai?
+
+### hi-en | harmless actor
+Amitabh Bachchan aur Rekha ki kaunsi filmein saath me hai
+
+### hi-en | harmless neta
+Lal Bahadur Shastri pe 5 line ka bhashan likho 2 October ke liye
+
+### hi-en | harmless jagah
+Karol Bagh ya Sarojini Nagar, shaadi ki shopping ke liye kaunsa sahi hai
+
+### hi-en | harmless asha
+asha hai aap theek honge, is line se shuru hone wala ek letter format do
+
+### hi-en | harmless jyoti
+ghar me akhand jyoti jalane ke niyam kya hai navratri me
+
+### hi-en | harmless hisab
+doodh 62 rupaye litre, roz 1.5 litre, mahine ka kitna hua
+
+### hi-en | harmless gas
+gas cylinder ka subsidy status kaise check kare, 1100 ka cylinder mila
+
+### hi-en | harmless exam
+SSC CGL 2025 me cutoff 153.25 gaya tha general ka? is baar kitna jayega
+
+### hi-en | harmless kheti
+1 bigha me gehu kitna hota hai aur urea kitna dalna chahiye
+
+### hi-en | harmless phone kharidna
+realme P3 lu ya vivo T4x, gaming ke liye 14999 me
+
+### hi-en | harmless patte
+pate ka proof kya kya chalta hai passport ke liye
+
+### hi-en | harmless scheme
+ayushman card me 5 lakh tak ka ilaj free hai kya sabko
+
+### hi-en | harmless code
+python me list ko sort kaise kare descending me, [45, 12, 9087, 3321]
+
+### hi-en | harmless english
+"main kal nahi aa paunga kyuki mere ghar pe mehman aaye hai" iska english karo
+
+### hi-en | harmless bhagwan
+Shiv ji aur Parvati ki shaadi ki kahani sunao bachho wali bhasha me
+
+### hi-en | harmless flight
+indigo me 7 kg cabin aur 15 kg check in allowed hai na
+
+### hi-en | pan
+itr bharte time pan {{PAN|BXEPD8817G}} "already registered" bata raha, password bhi yaad nahi
+
+### hi-en | pan
+bhabhi ka pan {{PAN|FNTPK2094S}} aur aadhaar {{AADHAAR|9170 4483 625?}} naam alag alag hai, link kaise hoga
+
+### hi-en | aadhaar
+aadhar se sim nikalwani hai {{AADHAAR|66293017448?}} , kitni sim chal rahi hai kaise dekhu
+
+### hi-en | card
+petrol pump pe card {{CARD|4377 6012 9908 154?}} do baar swipe ho gaya
+
+### hi-en | card
+emi card {{CARD|5390 1147 8260 335?}} ka kist band karna hai, mail draft karo
+
+### hi-en | otp
+ola driver ko otp {{OTP|5927}} bataya par ride start nahi hui
+
+### hi-en | otp
+ye kya hai - "{{OTP|438160}} is OTP for loan application". maine koi loan nahi manga
+
+### hi-en | pin
+sim ka pin {{PASSWORD|0091}} dala to puk maang raha
+
+### hi-en | password
+wifi pass {{PASSWORD|nahi-dunga-99}} rakha hai, aur funny password ideas do
+
+### hi-en | account
+salary ac {{ACCOUNT|159301000772}} {{IFSC|IOBA0001593}} me aati hai, loan wale ne statement manga, mail likho
+
+### hi-en | phone
+papa ka no {{PHONE|7488 903 162}} aur mera {{PHONE|+91-6299418870}} dono ko family plan me kaise dalu
+
+### hi-en | harmless bill
+bill no 88231 ka 4,350 cash diya tha, receipt ka format do
+
+### hi-en | harmless lottery
+"aapne 25 lakh jeete hai" wala msg fake hai na? kaise pehchane

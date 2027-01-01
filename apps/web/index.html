@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<!-- The build adds the Content-Security-Policy here. See vite.config.ts. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<!-- Browser translation would send the page, with the person's text, to a translation service. -->
+<meta name="google" content="notranslate">
+<meta name="format-detection" content="telephone=no, email=no, address=no, date=no">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
+<title>Private mode for AI chats</title>
+<meta name="description" content="Hide private details before you paste text into an AI chat, then put them back in the reply. Everything happens on your device.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd84d'/%3E%3Crect x='5' y='12' width='22' height='8' rx='2' fill='%2316202c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Private mode for AI chats</h1>
+  <p class="lead">Hide your private details before you paste text into ChatGPT, Gemini or Claude. Put them back when the reply comes.</p>
+  <p class="demo" aria-hidden="true"><span>My number is <mark class="found">98765 43210</mark></span><span><span class="arrow">→</span> My number is <span class="ph">[PHONE-1]</span></span></p>
+  <p class="promise">Everything happens on this device. Your text is not sent to us or anyone else.</p>
+  <noscript><p class="notice bad">This page needs JavaScript to check your text. Please turn it on.</p></noscript>
+</header>
+
+<main>
+  <section class="step" id="step-1" aria-labelledby="h-1">
+    <div class="step-head">
+      <h2 id="h-1" tabindex="-1"><span class="n">1.</span> Add your text</h2>
+      <p id="chat-note" hidden></p>
+    </div>
+    <div class="step-body">
+      <label class="cap" for="source">Your message, letter or statement</label>
+      <textarea id="source" rows="7" placeholder="Paste or type here" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" data-gramm="false" data-lt-active="false"></textarea>
+      <div class="row">
+        <button type="button" class="main" id="check">Check my text</button>
+        <button type="button" id="add-pdf">Add a PDF</button>
+        <button type="button" id="example">Try an example</button>
+        <input type="file" id="pdf-file" accept="application/pdf,.pdf" hidden aria-label="Choose a PDF">
+      </div>
+      <p class="hint" id="pdf-hint">PDFs are read on this device, up to 20 MB and 200 pages. Scans and photos can't be read yet.</p>
+
+      <div class="notice" id="pdf-busy" hidden>
+        <p id="pdf-progress" role="status"></p>
+        <button type="button" id="pdf-cancel">Stop reading</button>
+      </div>
+      <div class="notice" id="pdf-lock" hidden>
+        <label for="pdf-password" id="pdf-lock-label"></label>
+        <input type="password" id="pdf-password" autocomplete="off">
+        <p class="hint">The password is used only to open the file on this device.</p>
+        <div class="row">
+          <button type="button" class="main" id="pdf-open">Open PDF</button>
+          <button type="button" id="pdf-skip">Cancel</button>
+        </div>
+      </div>
+      <div class="notice" id="pdf-result" role="status" tabindex="-1" hidden></div>
+      <div class="notice bad" id="problem" role="alert" hidden></div>
+    </div>
+  </section>
+
+  <section class="step" id="step-2" aria-labelledby="h-2">
+    <div class="step-head">
+      <h2 id="h-2" tabindex="-1"><span class="n">2.</span> Check what is hidden</h2>
+      <p id="summary" role="status">Your text will show here after the check.</p>
+    </div>
+    <div class="step-body" id="review" hidden>
+      <div class="pair">
+        <div class="pane">
+          <h3 id="orig-cap">Your text</h3>
+          <p class="hint"><mark class="found">Highlighted</mark> parts will be hidden.</p>
+          <div class="text" id="original" tabindex="0" role="region" aria-labelledby="orig-cap"></div>
+          <label class="cap" for="phrase">Missed something? Select it in the text above, or type it here.</label>
+          <div class="join">
+            <input type="text" id="phrase" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" writingsuggestions="false" data-gramm="false" enterkeyhint="done">
+            <button type="button" id="hide-phrase">Hide this</button>
+          </div>
+          <p class="hint" id="phrase-note" role="status"></p>
+        </div>
+        <div class="pane">
+          <h3>What we found</h3>
+          <p class="hint" id="list-hint">Untick anything the AI needs to see.</p>
+          <div id="found" role="group" aria-label="What we found"></div>
+        </div>
+      </div>
+
+      <div class="safe">
+        <h3 id="safe-cap">What the AI will see</h3>
+        <div class="text" id="safe" tabindex="0" role="region" aria-labelledby="safe-cap"></div>
+        <p class="warn" id="miss-note"><strong>We can miss things.</strong> Read the safe text before you send it.</p>
+        <button type="button" class="main big" id="copy-safe" aria-describedby="miss-note">Copy safe text</button>
+        <p class="hint" id="copy-note" role="status"></p>
+        <p class="links"><span>Then paste it into</span>
+          <a href="https://chatgpt.com/" target="_blank" rel="noreferrer noopener">ChatGPT</a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noreferrer noopener">Gemini</a>
+          <a href="https://claude.ai/" target="_blank" rel="noreferrer noopener">Claude</a>
+        </p>
+        <p class="keep"><strong>Keep this tab open.</strong> Your details are kept only in this tab, and closing it clears them. Phones sometimes close tabs when you switch apps. If that happens, start again from step 1.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" id="step-3" aria-labelledby="h-3">
+    <div class="step-head">
+      <h2 id="h-3" tabindex="-1"><span class="n">3.</span> Bring back the reply</h2>
+      <p id="reply-hint">When the AI answers, paste its reply here and we put your details back.</p>
+    </div>
+    <div class="step-body" id="reply-body" hidden>
+      <label class="cap" for="reply">The AI's reply</label>
+      <textarea id="reply" rows="6" placeholder="Paste the reply here" autocomplete="off" autocorrect="off" spellcheck="false" writingsuggestions="false" data-gramm="false" data-lt-active="false"></textarea>
+      <div class="row"><button type="button" id="example-reply" hidden>Use an example reply</button></div>
+      <div id="restored-box" hidden>
+        <h3 id="restored-cap">Reply with your details</h3>
+        <p class="hint" id="restored-note" role="status"></p>
+        <div class="notice bad" id="unknown" role="alert" hidden></div>
+        <div class="text" id="restored" tabindex="0" role="region" aria-labelledby="restored-cap"></div>
+        <button type="button" class="main big" id="copy-reply">Copy finished reply</button>
+        <p class="hint" id="copy-reply-note" role="status"></p>
+      </div>
+      <div class="next">
+        <h3>What next?</h3>
+        <div class="row">
+          <button type="button" id="follow-up">Write another message in this chat</button>
+          <button type="button" class="danger" id="start-over">Start over</button>
+        </div>
+        <p class="hint">In the same chat, each detail keeps the same label. Start over when you open a new chat.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="pick" id="pick" hidden><button type="button" class="main" id="pick-hide"></button></div>
+
+<dialog id="confirm" aria-labelledby="confirm-h" aria-describedby="confirm-p">
+  <h2 id="confirm-h">Clear everything?</h2>
+  <p id="confirm-p">This removes your text and the hidden details from this tab. We won't be able to put details back into earlier replies.</p>
+  <div class="row">
+    <button type="button" class="main" id="confirm-no">Keep my text</button>
+    <button type="button" class="danger" id="confirm-yes">Clear everything</button>
+  </div>
+</dialog>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+# Browser extension
+
+Hides private details in a message before it goes to ChatGPT, Gemini or Claude, and shows them again in the reply. Chrome, Manifest V3.
+
+**Not tested on the live, signed-in sites.** It works on hand-made sample pages that imitate them. Real pages can differ, so try it with made-up details first.
+
+## Load it
+
+1. In the project folder, run `npm run build -w @pm/extension`. This writes `apps/extension/dist`.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and pick `apps/extension/dist`.
+4. Reload any ChatGPT, Gemini or Claude tab that was already open.
+
+The extension's button in the toolbar says whether the current page is recognised.
+
+## How it works
+
+- **Sending.** It catches Enter, the send button and form submit before the page's own code does, and holds the message while it is checked on your device. If something is found, a card shows each item with a tick box, a way to hide more text, and a preview of what the AI will see. "Hide and send" puts the protected text in the box, reads it back, and only presses send if it matches and no ticked value is left. Differences in spacing and blank lines are ignored in that comparison, because editors change them. If nothing is found, the message goes, with no claim that it is safe.
+- **Pasting and dropping text.** Checked before the page gets it. Only plain text is passed on, so formatting is lost.
+- **Private box.** The small button above the message box opens the extension's own writing box. The site gets only the version you approve.
+- **Replies.** A card under each reply shows it with your details put back. The page's own text keeps the placeholders.
+- **Per chat.** Each conversation has its own list of values, in the tab's memory only. It survives moving between chats in the same tab and the first address change of a new chat. Reloading or closing the tab forgets it, and old replies then say that the details are gone. Labels already on the page are not used again for new values.
+
+### Keeping private text away from the page
+
+Everything private is drawn in a blank frame inside a closed shadow root. The frame is needed: tests showed that a page can read text inside a closed shadow root by searching with `window.find()` and stretching the selection.
+
+| Code | Job |
+| --- | --- |
+| `src/adapters.ts` | Finds the box, send button and replies on each site, with fallbacks |
+| `src/guard.ts` | Holds, checks and releases messages and pastes |
+| `src/box.ts` | Reads, fills and sends the site's box |
+| `src/hide.ts`, `src/session.ts` | What to hide, and one vault per chat |
+| `src/replies.ts` | Cards with restored replies |
+| `src/ui/` | The interface |
+
+## Permissions
+
+None are requested. The content script runs only on `https://chatgpt.com/*`, `https://gemini.google.com/*` and `https://claude.ai/*`, because that is where it reads and fills the message box. Chrome shows this as access to those three sites.
+
+`chrome.storage.session` would let details survive a reload, but it needs an extra permission and a background worker, and keeps values for longer. It is not used. Extension pages have a strict content policy with no outside connections.
+
+## Limits
+
+- **It can miss things.** Always read the preview.
+- **The site can read its own box while you type**, for example to save a draft. Hiding at send time cannot undo that. Use the private box, or paste, for anything sensitive.
+- **Files, images and voice are not checked.** You get a warning when you attach a file or press a button that looks like upload or voice.
+- **Only the main message box is checked.** Editing an old message, or any other box, gets a warning and no check.
+- **Layout changes can break it.** If the box cannot be found, a warning says the page is not protected. If only the send button cannot be found, clicking it is not checked, but Enter still is. Buttons are partly found by their English names, so other site languages are more likely to fail.
+- It guards against ordinary page code, not a hostile site or other extensions. A hostile page could still test a guess with `window.find()`, or ask you to type details somewhere else.
+- After "Send without hiding" or an unticked item, the AI gets the real text.
+- It does not make you anonymous, and it is not a legal compliance tool.
+
+## Tests
+
+```
+npx vitest run apps/extension
+npm run e2e -w @pm/extension
+```
+
+The browser tests load the unpacked extension in Chromium and serve the pages in `samples/` at the real addresses. Everything else is blocked, so nothing reaches the internet.
+
+The samples are hand-made imitations, not captures. The ChatGPT light page and the Gemini message box follow the live signed-out pages seen on 1 January 2027. The signed-in ChatGPT page, Gemini's send button and replies, and all of Claude are from memory. Their editors are simple stand-ins, not the real ProseMirror or Quill.
+
+Most tests use a second build in `.test-build/dist`, made with `node build.ts --test`. It opens the shadow roots and lets a test make the check fail. Never ship it. Separate tests run the shipped build and confirm that its roots are closed and the test code is gone. Screenshots are saved in `test-results/screenshots`.

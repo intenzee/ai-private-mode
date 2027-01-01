@@ -1,0 +1,29 @@
+{
+  "name": "ai-private-mode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "eval": "node eval/run.ts",
+    "build:web": "npm run build -w @pm/web",
+    "build:extension": "npm run build -w @pm/extension",
+    "build": "npm run build:web && npm run build:extension",
+    "e2e:web": "npm run e2e -w @pm/web",
+    "e2e:extension": "npm run e2e -w @pm/extension",
+    "e2e": "npm run e2e:web && npm run e2e:extension",
+    "check": "npm run typecheck && npm test && npm run build && npm run e2e && npm run eval"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/chrome": "*",
+    "@types/node": "^24",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

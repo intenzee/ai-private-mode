@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- Hand-made imitation for tests. Not a capture of the real page. Structure checked from memory only, as the real page needs sign-in. -->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Sample: Claude</title><link rel="stylesheet" href="/sample-assets/site.css"></head>
+<body data-box="[data-testid=chat-input]" data-thread="#thread" data-send="[aria-label='Send message']" data-send-slot="fieldset" data-reply=".font-claude-response" data-home="/new" data-chat="/chat/">
+<nav><button id="new-chat" type="button">New chat</button></nav>
+<main>
+<div id="thread"></div>
+<fieldset class="frame">
+<input type="file" data-testid="file-upload" hidden multiple>
+<div class="ProseMirror" contenteditable="true" data-testid="chat-input" role="textbox" aria-label="Write your prompt to Claude"><p><br></p></div>
+<button type="button" aria-label="Send message">↑</button>
+</fieldset>
+</main>
+<template><div data-is-streaming="false"><div class="font-claude-response"></div></div></template>
+<script src="/sample-assets/site.js"></script>
+</body>
+</html>

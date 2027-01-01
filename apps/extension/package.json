@@ -1,0 +1,4 @@
+{
+  "name": "@pm/extension", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "build": "node build.ts", "e2e": "npm run build && playwright test" }
+}

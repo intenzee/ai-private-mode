@@ -1,0 +1,96 @@
+{"id":"blind-1","text":"Hi, I'm Devika Nambiar and my flat deposit has not been returned for 3 months. Landlord is Joseph Kurian, his number is 94470 11223. Draft a firm but polite email.","labels":[{"type":"NAME","start":8,"end":22,"value":"Devika Nambiar"},{"type":"NAME","start":91,"end":104,"value":"Joseph Kurian"},{"type":"PHONE","start":120,"end":131,"value":"94470 11223"}],"lang":"en"}
+{"id":"blind-2","text":"pls check this sms is real or fraud: Dear Customer your a/c no 30219948812 will be blocked today. Update KYC","labels":[{"type":"ACCOUNT","start":63,"end":74,"value":"30219948812"}],"lang":"en"}
+{"id":"blind-3","text":"Aadhaar update form rejected. Aadhaar 7881 1892 8438 name as per card Mohd Irfan Ansari. What documents do I carry?","labels":[{"type":"AADHAAR","start":38,"end":52,"value":"7881 1892 8438"},{"type":"NAME","start":70,"end":87,"value":"Mohd Irfan Ansari"}],"lang":"en"}
+{"id":"blind-4","text":"my pan is BKQPN4417D and it shows inoperative, what to do","labels":[{"type":"PAN","start":10,"end":20,"value":"BKQPN4417D"}],"lang":"en"}
+{"id":"blind-5","text":"Convert to a formal letter: Lalrinpuii from Aizawl wants leave from 4 to 9 March because of her sister's wedding","labels":[{"type":"NAME","start":28,"end":38,"value":"Lalrinpuii"}],"lang":"en"}
+{"id":"blind-6","text":"Patient: Harpreet Kaur Sandhu, 54/F. HbA1c 8.1, creatinine 1.2. Referred by Dr Anil Deshmukh. Explain this report simply.","labels":[{"type":"NAME","start":9,"end":29,"value":"Harpreet Kaur Sandhu"},{"type":"NAME","start":79,"end":92,"value":"Anil Deshmukh"}],"lang":"en"}
+{"id":"blind-7","text":"Sent 4500 to harpreet.s@okhdfcbank. Money debited but shop says not received. Write complaint.","labels":[{"type":"UPI","start":13,"end":34,"value":"harpreet.s@okhdfcbank"}],"lang":"en"}
+{"id":"blind-8","text":"Refund karwa do yaar, card 5241 6481 7316 0080 se payment hua tha Flipkart pe","labels":[{"type":"CARD","start":27,"end":46,"value":"5241 6481 7316 0080"}],"lang":"hi-en"}
+{"id":"blind-9","text":"mera naam Saurabh Tiwari hai aur main B-204, Shivalik Apartments, Sector 62, Noida 201309 me rehta hu, society ko notice likhna hai parking ke liye","labels":[{"type":"NAME","start":10,"end":24,"value":"Saurabh Tiwari"},{"type":"ADDRESS","start":38,"end":89,"value":"B-204, Shivalik Apartments, Sector 62, Noida 201309"}],"lang":"hi-en"}
+{"id":"blind-10","text":"OTP 739204 aaya hai bina kuch kiye, kya mera account hack ho gaya?","labels":[{"type":"OTP","start":4,"end":10,"value":"739204"}],"lang":"hi-en"}
+{"id":"blind-11","text":"wifi ka password Chai@Time#77 hai, guests ke liye ek cute poster text banao","labels":[{"type":"PASSWORD","start":17,"end":29,"value":"Chai@Time#77"}],"lang":"hi-en"}
+{"id":"blind-12","text":"Account holder Fatima Sheikh, A/C 50100234458871, IFSC HDFC0001729, please write the NEFT request letter to branch manager","labels":[{"type":"NAME","start":15,"end":28,"value":"Fatima Sheikh"},{"type":"ACCOUNT","start":34,"end":48,"value":"50100234458871"},{"type":"IFSC","start":55,"end":66,"value":"HDFC0001729"}],"lang":"en"}
+{"id":"blind-13","text":"मेरा नाम सुनीता यादव है। मेरा आधार नंबर 7872 8490 7314 है। राशन कार्ड के लिए आवेदन पत्र लिखिए।","labels":[{"type":"NAME","start":9,"end":20,"value":"सुनीता यादव"},{"type":"AADHAAR","start":40,"end":54,"value":"7872 8490 7314"}],"lang":"hi"}
+{"id":"blind-14","text":"सर, मैं रमेश चंद्र जोशी, मकान नं 45, गली नं 3, शिवपुरी, बरेली 243001 का निवासी हूँ। हमारे मोहल्ले में पानी नहीं आ रहा है।","labels":[{"type":"NAME","start":8,"end":23,"value":"रमेश चंद्र जोशी"},{"type":"ADDRESS","start":25,"end":68,"value":"मकान नं 45, गली नं 3, शिवपुरी, बरेली 243001"}],"lang":"hi"}
+{"id":"blind-15","text":"मेरे फोन 9812304567 पर रोज़ स्पैम कॉल आते हैं, ट्राई को शिकायत कैसे लिखूँ?","labels":[{"type":"PHONE","start":9,"end":19,"value":"9812304567"}],"lang":"hi"}
+{"id":"blind-16","text":"Resume help: Tenzin Dolma | tenzin.dolma@example.com | +91-98160-44556 | Gangtok. 3 yrs in hotel front desk. Make it better for a resort job.","labels":[{"type":"NAME","start":13,"end":25,"value":"Tenzin Dolma"},{"type":"EMAIL","start":28,"end":52,"value":"tenzin.dolma@example.com"},{"type":"PHONE","start":55,"end":70,"value":"+91-98160-44556"}],"lang":"en"}
+{"id":"blind-17","text":"Kindly reply to accounts.payable@example.co.in that invoice INV-2024-00817 is already paid","labels":[{"type":"EMAIL","start":16,"end":46,"value":"accounts.payable@example.co.in"}],"lang":"en"}
+{"id":"blind-18","text":"Regards,\nSubramaniam Iyer\nChartered Accountant\n044 2811 0099\n\nmake this signature look professional","labels":[{"type":"NAME","start":9,"end":25,"value":"Subramaniam Iyer"},{"type":"PHONE","start":47,"end":60,"value":"044 2811 0099"}],"lang":"en"}
+{"id":"blind-19","text":"netbanking user id locked. password was Monsoon2024! and it says wrong, draft mail to bank support","labels":[{"type":"PASSWORD","start":40,"end":52,"value":"Monsoon2024!"}],"lang":"en"}
+{"id":"blind-20","text":"Mummy ka PAN DZTPS8834K aur mera FGLPR2093M dono form 15G me kaise bharna hai","labels":[{"type":"PAN","start":13,"end":23,"value":"DZTPS8834K"},{"type":"PAN","start":33,"end":43,"value":"FGLPR2093M"}],"lang":"hi-en"}
+{"id":"blind-21","text":"ghar ka pata: H.No. 7-1-414, Ameerpet, Hyderabad - 500016. swiggy delivery instruction english me likh do","labels":[{"type":"ADDRESS","start":14,"end":57,"value":"H.No. 7-1-414, Ameerpet, Hyderabad - 500016"}],"lang":"hi-en"}
+{"id":"blind-22","text":"Is 8045678901 a fraud number? They called saying my courier has drugs","labels":[{"type":"PHONE","start":3,"end":13,"value":"8045678901"}],"lang":"en"}
+{"id":"blind-23","text":"Translate to Hindi: Mr. Gurmeet Singh Bedi will visit on Tuesday at 4 pm for the site survey.","labels":[{"type":"NAME","start":24,"end":42,"value":"Gurmeet Singh Bedi"}],"lang":"en"}
+{"id":"blind-24","text":"Write rent agreement between Ayesha Siddiqui (owner) and Nikhil Bhattacharya (tenant) for Flat 3C, 18 Lake Terrace, Kolkata 700029, rent 22000","labels":[{"type":"NAME","start":29,"end":44,"value":"Ayesha Siddiqui"},{"type":"NAME","start":57,"end":76,"value":"Nikhil Bhattacharya"},{"type":"ADDRESS","start":90,"end":130,"value":"Flat 3C, 18 Lake Terrace, Kolkata 700029"}],"lang":"en"}
+{"id":"blind-25","text":"atm pin 4826 bhool jata hu baar baar, yaad rakhne ka trick batao","labels":[{"type":"PASSWORD","start":8,"end":12,"value":"4826"}],"lang":"hi-en"}
+{"id":"blind-26","text":"UPI id 9898012345@paytm pe 250 bheja galti se, wapas kaise milega","labels":[{"type":"UPI","start":7,"end":23,"value":"9898012345@paytm"}],"lang":"hi-en"}
+{"id":"blind-27","text":"bank wale ne IFSC PUNB0244200 diya but not working after merger","labels":[{"type":"IFSC","start":18,"end":29,"value":"PUNB0244200"}],"lang":"en"}
+{"id":"blind-28","text":"dear sir my name is lakshmi narayana i am studying btech 2nd year i need fee concession letter","labels":[{"type":"NAME","start":20,"end":36,"value":"lakshmi narayana"}],"lang":"en"}
+{"id":"blind-29","text":"खाता संख्या 20188830456 में पैसे नहीं आए, SBIN0005943 शाखा है","labels":[{"type":"ACCOUNT","start":12,"end":23,"value":"20188830456"},{"type":"IFSC","start":42,"end":53,"value":"SBIN0005943"}],"lang":"hi"}
+{"id":"blind-30","text":"Pooja ko birthday wish likho funny wala, she is my best friend","labels":[{"type":"NAME","start":0,"end":5,"value":"Pooja"}],"lang":"hi-en"}
+{"id":"blind-31","text":"Employee: Zubair Lone\nEmp code: 40213\nBank A/c: 0049040100027788\nPAN: ACWPL7710Q\nNet pay: 61,240\nExplain the deductions","labels":[{"type":"NAME","start":10,"end":21,"value":"Zubair Lone"},{"type":"ACCOUNT","start":48,"end":64,"value":"0049040100027788"},{"type":"PAN","start":70,"end":80,"value":"ACWPL7710Q"}],"lang":"en"}
+{"id":"blind-32","text":"my card 4386637795017859 exp 08/29 cvv 318 got declined on irctc why","labels":[{"type":"CARD","start":8,"end":24,"value":"4386637795017859"},{"type":"CARD","start":29,"end":34,"value":"08/29"},{"type":"PASSWORD","start":39,"end":42,"value":"318"}],"lang":"en"}
+{"id":"blind-33","text":"please find attached the documents of my father late shri Baldev Raj Chopra for pension transfer to mother Kamla Chopra","labels":[{"type":"NAME","start":58,"end":75,"value":"Baldev Raj Chopra"},{"type":"NAME","start":107,"end":119,"value":"Kamla Chopra"}],"lang":"en"}
+{"id":"blind-34","text":"Code is 55190 for your Uber. Is this message phishing?","labels":[{"type":"OTP","start":8,"end":13,"value":"55190"}],"lang":"en"}
+{"id":"blind-35","text":"आपका ओटीपी 604118 है। यह मैसेज असली है या नकली?","labels":[{"type":"OTP","start":11,"end":17,"value":"604118"}],"lang":"hi"}
+{"id":"blind-36","text":"Deliver to: Meher Irani, 12 Cusrow Baug, Colaba Causeway, Mumbai 400001, ph 9820098200. Make a shipping label.","labels":[{"type":"NAME","start":12,"end":23,"value":"Meher Irani"},{"type":"ADDRESS","start":25,"end":71,"value":"12 Cusrow Baug, Colaba Causeway, Mumbai 400001"},{"type":"PHONE","start":76,"end":86,"value":"9820098200"}],"lang":"en"}
+{"id":"blind-37","text":"Kiran and Suraj are fighting over the window seat, write a funny story for my kids","labels":[{"type":"NAME","start":0,"end":5,"value":"Kiran"},{"type":"NAME","start":10,"end":15,"value":"Suraj"}],"lang":"en"}
+{"id":"blind-38","text":"Hi, this is Oindrila from HR. Kindly share your documents by Friday. -- rewrite this warmer","labels":[{"type":"NAME","start":12,"end":20,"value":"Oindrila"}],"lang":"en"}
+{"id":"blind-39","text":"aadhar no. 675390075724 link nahi ho raha mobile 7004412398 se","labels":[{"type":"AADHAAR","start":11,"end":23,"value":"675390075724"},{"type":"PHONE","start":49,"end":59,"value":"7004412398"}],"lang":"hi-en"}
+{"id":"blind-40","text":"Witness 1: K. Venkatesh  Witness 2: P. Saraswathi Amma. Format this affidavit page","labels":[{"type":"NAME","start":11,"end":23,"value":"K. Venkatesh"},{"type":"NAME","start":36,"end":54,"value":"P. Saraswathi Amma"}],"lang":"en"}
+{"id":"blind-41","text":"send 2000 to kirana-store.44@ybl monthly reminder text bana do","labels":[{"type":"UPI","start":13,"end":32,"value":"kirana-store.44@ybl"}],"lang":"hi-en"}
+{"id":"blind-42","text":"complaint: Mr. D'Souza of Casa Maria, House 221, Near St Anne Church, Bandra West, Mumbai plays loud music after 11 pm","labels":[{"type":"NAME","start":11,"end":22,"value":"Mr. D'Souza"},{"type":"ADDRESS","start":26,"end":89,"value":"Casa Maria, House 221, Near St Anne Church, Bandra West, Mumbai"}],"lang":"en"}
+{"id":"blind-43","text":"मेरी पत्नी अंजलि का पासपोर्ट खो गया है, एफआईआर का आवेदन लिख दो","labels":[{"type":"NAME","start":11,"end":16,"value":"अंजलि"}],"lang":"hi"}
+{"id":"blind-44","text":"login: rkverma88@example.org pass: verma@1988 cant login to epfo","labels":[{"type":"EMAIL","start":7,"end":28,"value":"rkverma88@example.org"},{"type":"PASSWORD","start":35,"end":45,"value":"verma@1988"}],"lang":"en"}
+{"id":"blind-45","text":"Vehicle owner Thangjam Ibomcha, RC lost, Kwakeithel Mayai Koibi, Imphal West 795001. Write application for duplicate RC.","labels":[{"type":"NAME","start":14,"end":30,"value":"Thangjam Ibomcha"},{"type":"ADDRESS","start":41,"end":83,"value":"Kwakeithel Mayai Koibi, Imphal West 795001"}],"lang":"en"}
+{"id":"blind-46","text":"S/o Ram Avtar Gupta, R/o Village Rampur Kalan, Post Dhampur, Dist Bijnor, UP 246761 -- is this the right way to write in affidavit?","labels":[{"type":"NAME","start":4,"end":19,"value":"Ram Avtar Gupta"},{"type":"ADDRESS","start":25,"end":83,"value":"Village Rampur Kalan, Post Dhampur, Dist Bijnor, UP 246761"}],"lang":"en"}
+{"id":"blind-47","text":"Blood report of my daughter Ananya, age 6, WBC 14000. should i worry","labels":[{"type":"NAME","start":28,"end":34,"value":"Ananya"}],"lang":"en"}
+{"id":"blind-48","text":"hey can u write a breakup text to rohit, keep it kind","labels":[{"type":"NAME","start":34,"end":39,"value":"rohit"}],"lang":"en"}
+{"id":"blind-49","text":"Sir mai imran khan s/o salim khan gram panchayat me kaam karta hu salary nahi mila","labels":[{"type":"NAME","start":8,"end":18,"value":"imran khan"},{"type":"NAME","start":23,"end":33,"value":"salim khan"}],"lang":"hi-en"}
+{"id":"blind-50","text":"HDFC credit card ending 4417 was charged twice, write to support","labels":[],"lang":"en"}
+{"id":"blind-51","text":"My old number (+91) 99100 55443 is still linked to the bank, new one is 99100.55444","labels":[{"type":"PHONE","start":14,"end":31,"value":"(+91) 99100 55443"},{"type":"PHONE","start":72,"end":83,"value":"99100.55444"}],"lang":"en"}
+{"id":"blind-52","text":"LIC policy holder Venkata Ramana Reddy DOB 12/08/1961 nominee Padmavathi. Draft claim intimation.","labels":[{"type":"NAME","start":18,"end":38,"value":"Venkata Ramana Reddy"},{"type":"NAME","start":62,"end":72,"value":"Padmavathi"}],"lang":"en"}
+{"id":"blind-53","text":"Salary account 9180 1002 3344 55 axis bank me hai, usko savings me convert karna hai","labels":[{"type":"ACCOUNT","start":15,"end":32,"value":"9180 1002 3344 55"}],"lang":"hi-en"}
+{"id":"blind-54","text":"Write to my tutor Ms. Grace Lyngdoh that I will miss Thursday's class","labels":[{"type":"NAME","start":18,"end":35,"value":"Ms. Grace Lyngdoh"}],"lang":"en"}
+{"id":"blind-55","text":"नमस्ते, मैं मोहम्मद आसिफ बोल रहा हूँ, मुझे बिजली बिल की शिकायत करनी है, उपभोक्ता क्रमांक 7721093","labels":[{"type":"NAME","start":12,"end":24,"value":"मोहम्मद आसिफ"}],"lang":"hi"}
+{"id":"blind-56","text":"मेरा पासवर्ड dilli#6 है पर लॉगिन नहीं हो रहा","labels":[{"type":"PASSWORD","start":13,"end":20,"value":"dilli#6"}],"lang":"hi"}
+{"id":"blind-57","text":"Write a poem on monsoon in Kerala","labels":[],"lang":"en"}
+{"id":"blind-58","text":"what is the capital of arunachal pradesh and its population in 2011","labels":[],"lang":"en"}
+{"id":"blind-59","text":"Order #408-7719023-5561147 not delivered, tracking 1490812345678 says out for delivery since monday","labels":[],"lang":"en"}
+{"id":"blind-60","text":"Explain why 9876543210 mod 97 is easy to compute","labels":[],"lang":"en"}
+{"id":"blind-61","text":"Pin code 560034 me zepto available hai kya?","labels":[],"lang":"hi-en"}
+{"id":"blind-62","text":"I forgot my password, how do I reset it on Gmail?","labels":[],"lang":"en"}
+{"id":"blind-63","text":"is my password strong if it has 12 characters?","labels":[],"lang":"en"}
+{"id":"blind-64","text":"Compare Tata Nexon and Maruti Brezza for a family of 4, budget 12,50,000","labels":[],"lang":"en"}
+{"id":"blind-65","text":"Who was Mahatma Gandhi and why did he start the Dandi march?","labels":[],"lang":"en"}
+{"id":"blind-66","text":"Summarise the plot of Sholay in 5 lines","labels":[],"lang":"en"}
+{"id":"blind-67","text":"Best places to visit near MG Road Bangalore for a date","labels":[],"lang":"en"}
+{"id":"blind-68","text":"Sachin Tendulkar ke kitne centuries hai ODI me?","labels":[],"lang":"hi-en"}
+{"id":"blind-69","text":"Write a python function to check if a 12 digit number is a valid Aadhaar number","labels":[],"lang":"en"}
+{"id":"blind-70","text":"Train 12952 leaves at 16:55 from NDLS, is it on time on 14-02-2027?","labels":[],"lang":"en"}
+{"id":"blind-71","text":"GST invoice no 27/2023-24/009813 dated 31.03.2024 total 1,18,000.00 check the tax","labels":[],"lang":"en"}
+{"id":"blind-72","text":"ISBN 9780143031031 which book is this","labels":[],"lang":"en"}
+{"id":"blind-73","text":"What is IFSC code and how is it different from MICR?","labels":[],"lang":"en"}
+{"id":"blind-74","text":"UTR number 412309887766 ka status kaise check kare","labels":[],"lang":"hi-en"}
+{"id":"blind-75","text":"mera otp nahi aa raha, kya karu","labels":[],"lang":"hi-en"}
+{"id":"blind-76","text":"prem aur nafrat par ek kavita likho","labels":[],"lang":"hi-en"}
+{"id":"blind-77","text":"मुझे खुशी है कि आप आए, इसे अंग्रेज़ी में लिखो","labels":[],"lang":"hi"}
+{"id":"blind-78","text":"दिल्ली से जयपुर की दूरी कितनी है और सबसे अच्छी ट्रेन कौन सी है?","labels":[],"lang":"hi"}
+{"id":"blind-79","text":"आधार कार्ड में पता कैसे बदलें?","labels":[],"lang":"hi"}
+{"id":"blind-80","text":"सूरज कब निकलता है और किरण क्या होती है, बच्चे को समझाना है","labels":[],"lang":"hi"}
+{"id":"blind-81","text":"Translate \"the sun rises in the east\" into Sanskrit","labels":[],"lang":"en"}
+{"id":"blind-82","text":"Our company is at Electronic City, what are good lunch places nearby","labels":[],"lang":"en"}
+{"id":"blind-83","text":"solve: 4532 8812 + 9901 4432 - 1200","labels":[],"lang":"en"}
+{"id":"blind-84","text":"Server log 2027-01-01T04:12:55Z id=7f3c9a10-22be-4c1f-9d3a-5b8b0f6c1e77 error 502, explain","labels":[],"lang":"en"}
+{"id":"blind-85","text":"make a diet chart for 1800 calories vegetarian","labels":[],"lang":"en"}
+{"id":"blind-86","text":"Tell me about Lakshmi puja muhurat and significance","labels":[],"lang":"hi-en"}
+{"id":"blind-87","text":"Is HDFC0001234 format ka code har bank me hota hai? matlab 4 letters phir zero","labels":[],"lang":"hi-en"}
+{"id":"blind-88","text":"Virat Kohli vs Babar Azam who is better batsman","labels":[],"lang":"en"}
+{"id":"blind-89","text":"iPhone 15 Pro Max price in India vs Dubai","labels":[],"lang":"en"}
+{"id":"blind-90","text":"train PNR status check karne ka best app","labels":[],"lang":"hi-en"}
+{"id":"blind-91","text":"@narendramodi handle twitter pe verified hai kya","labels":[],"lang":"hi-en"}
+{"id":"blind-92","text":"Write 3 interview questions for a java developer with 5 years experience","labels":[],"lang":"en"}
+{"id":"blind-93","text":"Ganesh Chaturthi ke liye whatsapp status do","labels":[],"lang":"hi-en"}
+{"id":"blind-94","text":"Nehru Place market timing on Sunday?","labels":[],"lang":"en"}
+{"id":"blind-95","text":"population of Uttar Pradesh is 241066874 right?","labels":[],"lang":"en"}
+{"id":"blind-96","text":"ticket number 300918827364 raised with airtel, no reply for 10 days, draft followup","labels":[],"lang":"en"}

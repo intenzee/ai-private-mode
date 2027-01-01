@@ -1,0 +1,80 @@
+{"id":"names2-1","text":"Remind Tanvi that the library books are due tomorrow","labels":[{"type":"NAME","start":7,"end":12,"value":"Tanvi"}],"lang":"en"}
+{"id":"names2-2","text":"Rukmini hasn't replied in two weeks, should I call her again?","labels":[{"type":"NAME","start":0,"end":7,"value":"Rukmini"}],"lang":"en"}
+{"id":"names2-3","text":"ask karthik if he can swap shifts with me on sunday","labels":[{"type":"NAME","start":4,"end":11,"value":"karthik"}],"lang":"hi-en"}
+{"id":"names2-4","text":"Lalthanmawia is joining our futsal team, write an intro","labels":[{"type":"NAME","start":0,"end":12,"value":"Lalthanmawia"}],"lang":"en"}
+{"id":"names2-5","text":"i think priyanka is upset with me, what should i text","labels":[{"type":"NAME","start":8,"end":16,"value":"priyanka"}],"lang":"hi-en"}
+{"id":"names2-6","text":"Gurpreet ne party ka bill abhi tak split nahi kiya","labels":[{"type":"NAME","start":0,"end":8,"value":"Gurpreet"}],"lang":"hi-en"}
+{"id":"names2-7","text":"Mehul aur Kinjal ki sagai ke liye gift ideas","labels":[{"type":"NAME","start":0,"end":5,"value":"Mehul"},{"type":"NAME","start":10,"end":16,"value":"Kinjal"}],"lang":"hi-en"}
+{"id":"names2-8","text":"Split 8400 between me, Anirudh, Shweta and Yusuf","labels":[{"type":"NAME","start":23,"end":30,"value":"Anirudh"},{"type":"NAME","start":32,"end":38,"value":"Shweta"},{"type":"NAME","start":43,"end":48,"value":"Yusuf"}],"lang":"hi-en"}
+{"id":"names2-9","text":"yaar ankit se udhar wapas lena hai, polite message do","labels":[{"type":"NAME","start":5,"end":10,"value":"ankit"}],"lang":"hi-en"}
+{"id":"names2-10","text":"Temjen Ao will present the budget on Friday. Draft the agenda.","labels":[{"type":"NAME","start":0,"end":9,"value":"Temjen Ao"}],"lang":"en"}
+{"id":"names2-11","text":"Feedback on Swathi's presentation: too fast, good slides. Make it kind.","labels":[{"type":"NAME","start":12,"end":18,"value":"Swathi"}],"lang":"en"}
+{"id":"names2-12","text":"Why would Dinesh block me after one argument?","labels":[{"type":"NAME","start":10,"end":16,"value":"Dinesh"}],"lang":"hi-en"}
+{"id":"names2-13","text":"Jigmet and Padma run a homestay in Leh, write their description","labels":[{"type":"NAME","start":0,"end":6,"value":"Jigmet"},{"type":"NAME","start":11,"end":16,"value":"Padma"}],"lang":"en"}
+{"id":"names2-14","text":"thank Roshan for covering my night duty","labels":[{"type":"NAME","start":6,"end":12,"value":"Roshan"}],"lang":"en"}
+{"id":"names2-15","text":"शालिनी ने नौकरी छोड़ दी, उसे हिम्मत देने वाला संदेश लिखो","labels":[{"type":"NAME","start":0,"end":6,"value":"शालिनी"}],"lang":"hi"}
+{"id":"names2-16","text":"इरफ़ान को जन्मदिन की बधाई दो","labels":[{"type":"NAME","start":0,"end":6,"value":"इरफ़ान"}],"lang":"hi"}
+{"id":"names2-17","text":"गीता और मोहन में झगड़ा हो गया, सुलह कैसे करवाऊँ?","labels":[{"type":"NAME","start":0,"end":4,"value":"गीता"},{"type":"NAME","start":8,"end":12,"value":"मोहन"}],"lang":"hi"}
+{"id":"names2-18","text":"कल राजेश वर्मा से मिलना है, क्या पूछूँ?","labels":[{"type":"NAME","start":3,"end":14,"value":"राजेश वर्मा"}],"lang":"hi"}
+{"id":"names2-19","text":"पिंकी की शादी के लिए भाषण लिखो","labels":[{"type":"NAME","start":0,"end":5,"value":"पिंकी"}],"lang":"hi"}
+{"id":"names2-20","text":"हमारे पड़ोसी हरीश रात को शोर करते हैं","labels":[{"type":"NAME","start":13,"end":17,"value":"हरीश"}],"lang":"hi"}
+{"id":"names2-21","text":"Banashree Gogoi submitted the tender late, can we still accept it?","labels":[{"type":"NAME","start":0,"end":15,"value":"Banashree Gogoi"}],"lang":"en"}
+{"id":"names2-22","text":"Move Chinmay to the backend team and tell him nicely","labels":[{"type":"NAME","start":5,"end":12,"value":"Chinmay"}],"lang":"en"}
+{"id":"names2-23","text":"Sr. Philomena taught me in class 4, write her a retirement card","labels":[{"type":"NAME","start":4,"end":13,"value":"Philomena"}],"lang":"hi-en"}
+{"id":"names2-24","text":"does ishita's excuse sound fake to you? she said her phone died","labels":[{"type":"NAME","start":5,"end":11,"value":"ishita"}],"lang":"en"}
+{"id":"names2-25","text":"Murugesan anna fixed the motor for 800, make a receipt","labels":[{"type":"NAME","start":0,"end":9,"value":"Murugesan"}],"lang":"en"}
+{"id":"names2-26","text":"Birsa Hembrom ka bank form reject ho gaya","labels":[{"type":"NAME","start":0,"end":13,"value":"Birsa Hembrom"}],"lang":"hi-en"}
+{"id":"names2-27","text":"Compare these two candidates: Nusrat Jahan Laskar and Pratyush Mohanty","labels":[{"type":"NAME","start":30,"end":49,"value":"Nusrat Jahan Laskar"},{"type":"NAME","start":54,"end":70,"value":"Pratyush Mohanty"}],"lang":"en"}
+{"id":"names2-28","text":"Cyrus says the boiler is fine but it leaks","labels":[{"type":"NAME","start":0,"end":5,"value":"Cyrus"}],"lang":"en"}
+{"id":"names2-29","text":"my son vihaan bites other kids at daycare","labels":[{"type":"NAME","start":7,"end":13,"value":"vihaan"}],"lang":"en"}
+{"id":"names2-30","text":"Sunny bhaiya ko bolo kal gaadi le aaye","labels":[{"type":"NAME","start":0,"end":5,"value":"Sunny"}],"lang":"hi-en"}
+{"id":"names2-31","text":"Invite Ibrahim Kutty and Susan George for the housewarming","labels":[{"type":"NAME","start":7,"end":20,"value":"Ibrahim Kutty"},{"type":"NAME","start":25,"end":37,"value":"Susan George"}],"lang":"en"}
+{"id":"names2-32","text":"Yangchen can't eat gluten, plan a dinner for her","labels":[{"type":"NAME","start":0,"end":8,"value":"Yangchen"}],"lang":"en"}
+{"id":"names2-33","text":"should i trust manoj with my spare keys","labels":[{"type":"NAME","start":15,"end":20,"value":"manoj"}],"lang":"en"}
+{"id":"names2-34","text":"Bhagyashree Patil left the company on 3 June, write the relieving letter","labels":[{"type":"NAME","start":0,"end":17,"value":"Bhagyashree Patil"}],"lang":"en"}
+{"id":"names2-35","text":"Devang thinks the earth is flat, give me calm replies","labels":[{"type":"NAME","start":0,"end":6,"value":"Devang"}],"lang":"hi-en"}
+{"id":"names2-36","text":"nikita didi ne recipe maangi hai, short me likh do","labels":[{"type":"NAME","start":0,"end":6,"value":"nikita"}],"lang":"hi-en"}
+{"id":"names2-37","text":"Poor Ammini lost her dog today, what do I say","labels":[{"type":"NAME","start":5,"end":11,"value":"Ammini"}],"lang":"hi-en"}
+{"id":"names2-38","text":"Keisham Ranjita won the state medal, write a news item","labels":[{"type":"NAME","start":0,"end":15,"value":"Keisham Ranjita"}],"lang":"en"}
+{"id":"names2-39","text":"Farida aunty wants a WhatsApp group rule list","labels":[{"type":"NAME","start":0,"end":6,"value":"Farida"}],"lang":"en"}
+{"id":"names2-40","text":"I borrowed Omkar's bike and scratched it. How do I tell him?","labels":[{"type":"NAME","start":11,"end":16,"value":"Omkar"}],"lang":"hi-en"}
+{"id":"names2-41","text":"what will it cost to grace a small hall with flowers","labels":[],"lang":"en"}
+{"id":"names2-42","text":"may i mark this lesson as done and deep clean later","labels":[],"lang":"en"}
+{"id":"names2-43","text":"asha hai ki aap theek honge, iska english kya hoga","labels":[],"lang":"hi-en"}
+{"id":"names2-44","text":"suraj nikalne se pehle uthne ke fayde","labels":[],"lang":"hi-en"}
+{"id":"names2-45","text":"khushi ke mauke par shayari do","labels":[],"lang":"hi-en"}
+{"id":"names2-46","text":"best sagar view resorts in goa","labels":[],"lang":"en"}
+{"id":"names2-47","text":"jyoti aur roshni me kya fark hai","labels":[],"lang":"hi-en"}
+{"id":"names2-48","text":"Meera Bai ke bhajan ka arth samjhao","labels":[],"lang":"hi-en"}
+{"id":"names2-49","text":"Write about Kalpana Chawla in 100 words","labels":[],"lang":"en"}
+{"id":"names2-50","text":"How tall is Ravindra Jadeja","labels":[],"lang":"en"}
+{"id":"names2-51","text":"Godrej vs Samsung fridge which lasts longer","labels":[],"lang":"en"}
+{"id":"names2-52","text":"Cafe near Lajpat Nagar with good wifi","labels":[],"lang":"en"}
+{"id":"names2-53","text":"Shirdi Sai Baba temple timings","labels":[],"lang":"en"}
+{"id":"names2-54","text":"Explain the ending of Chandni Bar","labels":[],"lang":"en"}
+{"id":"names2-55","text":"Arjun aur Krishna ka samvad geeta me","labels":[],"lang":"hi-en"}
+{"id":"names2-56","text":"Plot summary of Devdas","labels":[],"lang":"en"}
+{"id":"names2-57","text":"how do I cook rajma for 10 people","labels":[],"lang":"hi-en"}
+{"id":"names2-58","text":"Sardar Patel statue ki height kitni hai","labels":[],"lang":"hi-en"}
+{"id":"names2-59","text":"Mahindra Thar on road price in Pune","labels":[],"lang":"en"}
+{"id":"names2-60","text":"what rhymes with sunny in english","labels":[],"lang":"en"}
+{"id":"names2-61","text":"Is Lakme better than Maybelline","labels":[],"lang":"en"}
+{"id":"names2-62","text":"Raja Ram Mohan Roy and the Brahmo Samaj notes","labels":[],"lang":"en"}
+{"id":"names2-63","text":"Kiran Bedi kis batch ki IPS thi","labels":[],"lang":"hi-en"}
+{"id":"names2-64","text":"What is Sandhya vandanam","labels":[],"lang":"en"}
+{"id":"names2-65","text":"Tell Alexa to stop, she keeps playing music","labels":[],"lang":"en"}
+{"id":"names2-66","text":"Amul butter paneer recipe","labels":[],"lang":"en"}
+{"id":"names2-67","text":"प्रेमचंद की तीन कहानियों के नाम बताओ","labels":[],"lang":"hi"}
+{"id":"names2-68","text":"किरण बेदी कौन हैं?","labels":[],"lang":"hi"}
+{"id":"names2-69","text":"आशा है आप ठीक होंगे, इसका जवाब लिखो","labels":[],"lang":"hi"}
+{"id":"names2-70","text":"दीपक जलाने का सही समय क्या है?","labels":[],"lang":"hi"}
+{"id":"names2-71","text":"सीता और गीता फिल्म की कहानी क्या है?","labels":[],"lang":"hi"}
+{"id":"names2-72","text":"ज्योति और प्रकाश पर कविता लिखो","labels":[],"lang":"hi"}
+{"id":"names2-73","text":"सागर कितना गहरा होता है?","labels":[],"lang":"hi"}
+{"id":"names2-74","text":"Jaya TV schedule today","labels":[],"lang":"en"}
+{"id":"names2-75","text":"Lalbagh flower show dates","labels":[],"lang":"en"}
+{"id":"names2-76","text":"is patience a virtue or a habit","labels":[],"lang":"en"}
+{"id":"names2-77","text":"Write a haiku about dawn and hope","labels":[],"lang":"en"}
+{"id":"names2-78","text":"Rani pink and mustard yellow combination for lehenga","labels":[],"lang":"en"}
+{"id":"names2-79","text":"Victoria Memorial entry fee","labels":[],"lang":"en"}
+{"id":"names2-80","text":"Kavita likhne ke tips do","labels":[],"lang":"hi-en"}

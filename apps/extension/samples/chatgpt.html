@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Hand-made imitation for tests. Not a capture of the real page. Structure checked from memory only. -->
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Sample: ChatGPT, signed in</title><link rel="stylesheet" href="/sample-assets/site.css"></head>
+<body data-box="#prompt-textarea" data-thread="#thread" data-send="[data-testid=send-button]" data-send-slot=".frame" data-reply=".markdown" data-home="/" data-chat="/c/">
+<nav><button id="new-chat" type="button">New chat</button></nav>
+<main>
+<div id="thread"></div>
+<form class="frame">
+<input type="file" id="upload-files" hidden multiple>
+<button type="button" aria-label="Add files and more">+</button>
+<textarea name="prompt-textarea" style="display:none"></textarea>
+<div id="prompt-textarea" class="ProseMirror" contenteditable="true" role="textbox" aria-label="Chat with ChatGPT"><p><br></p></div>
+<button type="button" data-testid="send-button" aria-label="Send prompt">↑</button>
+</form>
+</main>
+<template><article data-turn="assistant"><div data-message-author-role="assistant"><div class="markdown prose"></div></div></article></template>
+<script src="/sample-assets/site.js"></script>
+</body>
+</html>

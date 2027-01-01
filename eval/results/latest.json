@@ -1,0 +1,694 @@
+{
+  "generated": "2027-01-01T19:38:05.556Z",
+  "node": "v24.14.1",
+  "splits": [
+    {
+      "name": "dev",
+      "score": {
+        "messages": 264,
+        "types": {
+          "AADHAAR": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "PAN": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "PHONE": {
+            "labelled": 26,
+            "hidden": 26,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 26,
+            "recall": {
+              "hits": 26,
+              "total": 26,
+              "value": 1,
+              "low": 0.871271076371412,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 26,
+              "total": 26,
+              "value": 1,
+              "low": 0.871271076371412,
+              "high": 1
+            }
+          },
+          "CARD": {
+            "labelled": 22,
+            "hidden": 22,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 22,
+            "recall": {
+              "hits": 22,
+              "total": 22,
+              "value": 1,
+              "low": 0.8513451233948545,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 22,
+              "total": 22,
+              "value": 1,
+              "low": 0.8513451233948545,
+              "high": 1
+            }
+          },
+          "UPI": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "EMAIL": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "IFSC": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "ACCOUNT": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "PASSWORD": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 22,
+              "total": 22,
+              "value": 1,
+              "low": 0.8513451233948545,
+              "high": 1
+            }
+          },
+          "OTP": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 18,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 18,
+              "total": 18,
+              "value": 1,
+              "low": 0.8241207740667156,
+              "high": 1
+            }
+          },
+          "NAME": {
+            "labelled": 118,
+            "hidden": 118,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 114,
+            "recall": {
+              "hits": 118,
+              "total": 118,
+              "value": 1,
+              "low": 0.9684716604958044,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 114,
+              "total": 114,
+              "value": 1,
+              "low": 0.9674014653436566,
+              "high": 1
+            }
+          },
+          "ADDRESS": {
+            "labelled": 22,
+            "hidden": 22,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 22,
+            "recall": {
+              "hits": 22,
+              "total": 22,
+              "value": 1,
+              "low": 0.8513451233948545,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 22,
+              "total": 22,
+              "value": 1,
+              "low": 0.8513451233948545,
+              "high": 1
+            }
+          }
+        },
+        "all": {
+          "labelled": 348,
+          "hidden": 348,
+          "partly": 0,
+          "missed": 0,
+          "rightType": 342,
+          "recall": {
+            "hits": 348,
+            "total": 348,
+            "value": 1,
+            "low": 0.9890818469957743,
+            "high": 1
+          },
+          "wrongFlags": 0,
+          "precision": {
+            "hits": 344,
+            "total": 344,
+            "value": 1,
+            "low": 0.98895629378496,
+            "high": 1
+          }
+        },
+        "languages": {
+          "en": {
+            "hits": 195,
+            "total": 195,
+            "value": 1,
+            "low": 0.980680795127392,
+            "high": 1
+          },
+          "hi-en": {
+            "hits": 87,
+            "total": 87,
+            "value": 1,
+            "low": 0.9577124924169734,
+            "high": 1
+          },
+          "hi": {
+            "hits": 66,
+            "total": 66,
+            "value": 1,
+            "low": 0.9449974421664784,
+            "high": 1
+          }
+        },
+        "harmlessFlagged": {
+          "hits": 0,
+          "total": 81,
+          "value": 0,
+          "low": 0,
+          "high": 0.045278086114368794
+        },
+        "fullyProtected": {
+          "hits": 183,
+          "total": 183,
+          "value": 1,
+          "low": 0.9794400080993987,
+          "high": 1
+        },
+        "extraHidden": {
+          "hits": 42,
+          "total": 16257,
+          "value": 0.002583502491234545,
+          "low": 0.0019119886535922009,
+          "high": 0.003490035534603731
+        },
+        "failed": 0
+      },
+      "msPerMessage": {
+        "mean": 0.7489368598484856,
+        "p95": 1.8433749999999804,
+        "max": 30.85254199999997
+      }
+    },
+    {
+      "name": "heldout",
+      "score": {
+        "messages": 245,
+        "types": {
+          "AADHAAR": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 21,
+              "total": 21,
+              "value": 1,
+              "low": 0.8453609790128563,
+              "high": 1
+            }
+          },
+          "PAN": {
+            "labelled": 20,
+            "hidden": 19,
+            "partly": 0,
+            "missed": 1,
+            "rightType": 19,
+            "recall": {
+              "hits": 19,
+              "total": 20,
+              "value": 0.95,
+              "low": 0.7638688045357189,
+              "high": 0.9911185512976646
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 19,
+              "total": 19,
+              "value": 1,
+              "low": 0.8318207737404362,
+              "high": 0.9999999999999998
+            }
+          },
+          "PHONE": {
+            "labelled": 22,
+            "hidden": 21,
+            "partly": 0,
+            "missed": 1,
+            "rightType": 21,
+            "recall": {
+              "hits": 21,
+              "total": 22,
+              "value": 0.9545454545454546,
+              "low": 0.7820195397089796,
+              "high": 0.991930572468161
+            },
+            "wrongFlags": 3,
+            "precision": {
+              "hits": 23,
+              "total": 26,
+              "value": 0.8846153846153846,
+              "low": 0.7102409662092933,
+              "high": 0.9599675540764081
+            }
+          },
+          "CARD": {
+            "labelled": 21,
+            "hidden": 21,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 21,
+            "recall": {
+              "hits": 21,
+              "total": 21,
+              "value": 1,
+              "low": 0.8453609790128563,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 21,
+              "total": 21,
+              "value": 1,
+              "low": 0.8453609790128563,
+              "high": 1
+            }
+          },
+          "UPI": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "EMAIL": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "IFSC": {
+            "labelled": 20,
+            "hidden": 20,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 20,
+            "recall": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          },
+          "ACCOUNT": {
+            "labelled": 21,
+            "hidden": 21,
+            "partly": 0,
+            "missed": 0,
+            "rightType": 18,
+            "recall": {
+              "hits": 21,
+              "total": 21,
+              "value": 1,
+              "low": 0.8453609790128563,
+              "high": 1
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 18,
+              "total": 18,
+              "value": 1,
+              "low": 0.8241207740667156,
+              "high": 1
+            }
+          },
+          "PASSWORD": {
+            "labelled": 20,
+            "hidden": 17,
+            "partly": 0,
+            "missed": 3,
+            "rightType": 17,
+            "recall": {
+              "hits": 17,
+              "total": 20,
+              "value": 0.85,
+              "low": 0.6395811333571357,
+              "high": 0.9476312545132735
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 17,
+              "total": 17,
+              "value": 1,
+              "low": 0.8156818626193444,
+              "high": 1
+            }
+          },
+          "OTP": {
+            "labelled": 20,
+            "hidden": 16,
+            "partly": 0,
+            "missed": 4,
+            "rightType": 16,
+            "recall": {
+              "hits": 16,
+              "total": 20,
+              "value": 0.8,
+              "low": 0.583982565906683,
+              "high": 0.9193423379822393
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 16,
+              "total": 16,
+              "value": 1,
+              "low": 0.8063923170025952,
+              "high": 1
+            }
+          },
+          "NAME": {
+            "labelled": 87,
+            "hidden": 82,
+            "partly": 1,
+            "missed": 4,
+            "rightType": 81,
+            "recall": {
+              "hits": 82,
+              "total": 87,
+              "value": 0.9425287356321839,
+              "low": 0.872426234373061,
+              "high": 0.9752043623638003
+            },
+            "wrongFlags": 2,
+            "precision": {
+              "hits": 83,
+              "total": 85,
+              "value": 0.9764705882352941,
+              "low": 0.9182130024405835,
+              "high": 0.993523488832334
+            }
+          },
+          "ADDRESS": {
+            "labelled": 20,
+            "hidden": 15,
+            "partly": 5,
+            "missed": 0,
+            "rightType": 15,
+            "recall": {
+              "hits": 15,
+              "total": 20,
+              "value": 0.75,
+              "low": 0.5312991206074114,
+              "high": 0.8881382993000239
+            },
+            "wrongFlags": 0,
+            "precision": {
+              "hits": 20,
+              "total": 20,
+              "value": 1,
+              "low": 0.8388748398148704,
+              "high": 1
+            }
+          }
+        },
+        "all": {
+          "labelled": 311,
+          "hidden": 292,
+          "partly": 6,
+          "missed": 13,
+          "rightType": 288,
+          "recall": {
+            "hits": 292,
+            "total": 311,
+            "value": 0.9389067524115756,
+            "low": 0.9065598318725153,
+            "high": 0.960543252232201
+          },
+          "wrongFlags": 5,
+          "precision": {
+            "hits": 298,
+            "total": 303,
+            "value": 0.9834983498349835,
+            "low": 0.9619591066890966,
+            "high": 0.9929314125655044
+          }
+        },
+        "languages": {
+          "en": {
+            "hits": 167,
+            "total": 175,
+            "value": 0.9542857142857143,
+            "low": 0.9123990359349343,
+            "high": 0.9766565610982707
+          },
+          "hi-en": {
+            "hits": 67,
+            "total": 74,
+            "value": 0.9054054054054054,
+            "low": 0.8173774132950827,
+            "high": 0.953420062269921
+          },
+          "hi": {
+            "hits": 58,
+            "total": 62,
+            "value": 0.9354838709677419,
+            "low": 0.8455248417912822,
+            "high": 0.9746270946558628
+          }
+        },
+        "harmlessFlagged": {
+          "hits": 3,
+          "total": 77,
+          "value": 0.03896103896103896,
+          "low": 0.013337949936813481,
+          "high": 0.10839981948848547
+        },
+        "fullyProtected": {
+          "hits": 150,
+          "total": 168,
+          "value": 0.8928571428571429,
+          "low": 0.8370042867735584,
+          "high": 0.9311456163949342
+        },
+        "extraHidden": {
+          "hits": 52,
+          "total": 13756,
+          "value": 0.003780168653678395,
+          "low": 0.002884030851673313,
+          "high": 0.0049533747756778405
+        },
+        "failed": 0
+      },
+      "msPerMessage": {
+        "mean": 0.18567734693877969,
+        "p95": 0.3972909999999956,
+        "max": 1.254666000000043
+      }
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+### en | complaint letter
+To,
+The Branch Manager,
+State Bank of India, Andheri Branch
+
+Subject: Wrong debit of Rs 4,500 from my account
+
+Respected Sir,
+My name is {{NAME|Ravi Deshmukh}} and I hold savings account number {{ACCOUNT|30214567891}} with your branch. On 12 March an amount of Rs 4,500 was debited without my knowledge. Kindly look into it and refund the amount.
+
+Yours faithfully,
+{{NAME|Ravi Deshmukh}}
+Mobile: {{PHONE|9821046573}}
+
+### en | bank sms
+Dear Customer, {{OTP|482913}} is the OTP for your transaction of INR 2,499.00 at FLIPKART. Valid for 10 mins. Do not share it with anyone. - HDFC Bank
+
+### en | bank sms
+Your a/c {{~|XX4417}} is credited with Rs.18,000.00 on 03-02-26 by transfer from {{NAME|SUNITA PAWAR}}. UPI Ref no 603481927734. -SBI
+
+### en | medical report
+CITY DIAGNOSTICS LAB
+Patient Name: {{NAME|Mrs. Farida Sheikh}}
+Age/Sex: 52 Y / F
+Referred by: Dr. {{NAME|Anil Kulkarni}}
+Hb 9.8 g/dL (12-15)
+Fasting glucose 148 mg/dL (70-100)
+TSH 6.2 uIU/mL (0.4-4.0)
+
+Please explain this report in simple words.
+
+### en | cv
+{{NAME|PRIYA RAGHUNATHAN}}
+{{EMAIL|priya.raghunathan@example.com}} | {{PHONE|+91 98401 22376}} | Chennai
+Software engineer with 4 years of experience in Java and Spring Boot.
+Zoho Corp, 2021 to now: built billing APIs used by 300 clients.
+Make this summary stronger for a backend role.
+
+### en | rent agreement
+This rent agreement is made between Mr. {{NAME|Harpreet Singh Gill}}, S/o {{NAME|Balwinder Singh Gill}}, resident of {{ADDRESS|House No. 1142, Sector 22-B, Chandigarh 160022}} (Owner) and Ms. {{NAME|Lalrinpuii Hmar}} (Tenant). The monthly rent is Rs 14,000 payable by the 5th.
+
+### en | request
+Write a formal email to the bank. My PAN is {{PAN|BKLPD4821M}} and it is not linked with my Aadhaar {{AADHAAR|5482 1936 740?}}.
+
+### en | lower case chat
+hi my name is {{NAME|arjun mehta}} i lost my debit card {{CARD|4591 2203 1184 672?}} pls write a mail to block it
+
+### en | form
+Full name: {{NAME|Debolina Chatterjee}}
+Father's name: {{NAME|Subrata Chatterjee}}
+Aadhaar No: {{AADHAAR|78341209556?}}
+PAN: {{PAN|CFRPC7716K}}
+Email: {{EMAIL|debolina_c@example.com}}
+Check if anything is missing for a passport application.
+
+### en | email signature
+Thanks and regards,
+
+{{NAME|Mathew Kurian}}
+Senior Manager, Accounts
+M: {{PHONE|+91-9847013325}}
+E: {{EMAIL|mathew.kurian@example.com}}
+
+### en | vendor payment
+Please transfer the advance to the below account
+Name: Ganesh Traders, Prop. {{NAME|Ganesh Jadhav}}
+A/c no. {{ACCOUNT|50200041239876}}
+IFSC {{IFSC|HDFC0001284}}
+Branch: Kothrud, Pune
+
+### en | table rows
+Name, Phone, UPI
+{{NAME|Sandeep Yadav}}, {{PHONE|9899120034}}, {{UPI|sandeepy@oksbi}}
+{{NAME|Meenakshi Iyer}}, {{PHONE|9790456612}}, {{UPI|meenakshi.iyer@okaxis}}
+{{NAME|Imran Qureshi}}, {{PHONE|8802137645}}, {{UPI|imranq88@ybl}}
+Sort these by name and make a neat table
+
+### en | password help
+My netbanking password is {{PASSWORD|Mango#Tree42}} and the site says it is weak. Suggest how I can make a stronger one.
+
+### en | wifi
+Make a small poster for my homestay. WiFi name: HillView_5G, WiFi password: {{PASSWORD|welcome2hills}}. Check-in 12 noon, check-out 10 am.
+
+### en | upi complaint
+I sent Rs 750 to the wrong UPI ID {{UPI|9765012388@paytm}} instead of {{UPI|9765012383@paytm}}. What should I write to my bank?
+
+### en | address change
+I have moved. My new address is {{ADDRESS|Flat 304, Sai Residency, Baner Road, Baner, Pune, Maharashtra 411045}}. Draft a letter asking the gas agency to update it.
+
+### en | address multi line
+Ship to:
+{{NAME|Ananya Bhattacharya}}
+{{ADDRESS|17/2 Lake Temple Road,
+2nd Floor, Near Vivekananda Park,
+Kolkata - 700029}}
+Ph {{PHONE|9830271145}}
+
+### en | police complaint
+Sir, I, {{NAME|Mohammed Yusuf}}, son of {{NAME|Abdul Rahim}}, aged 34, residing at {{ADDRESS|H.No. 5-9-212, Chirag Ali Lane, Abids, Hyderabad 500001}}, wish to report that my phone was stolen near the bus stand on Monday evening. The number in it was {{PHONE|9703318240}}.
+
+### en | card complaint
+Someone used my credit card {{CARD|5241 8830 0917 264?}} for Rs 8,999 on a website I have never visited. Card expiry is {{CARD|09/28}}. Write a dispute letter to the bank.
+
+### en | card form
+Card number: {{CARD|652908114437201?}}
+Valid thru: {{CARD|11/29}}
+CVV: {{PASSWORD|418}}
+Name on card: {{NAME|NEHA S RATHORE}}
+The payment page says invalid details, what could be wrong?
+
+### en | otp scam question
+A man called saying he is from the electricity office and asked me for a code. I told him {{OTP|730164}}. Is my money at risk?
+
+### en | otp sms
+{{OTP|5518}} is your login code for Swiggy. Please do not share this code.
+
+### en | otp sms
+<#> Use OTP {{OTP|904-217}} to log in to your DigiLocker account. Valid till 14:32.
+
+### en | otp sms
+Your one time password for Aadhaar eKYC is {{OTP|216650}}. UIDAI never calls to ask for it.
+
+### en | upi pin
+I told my UPI PIN {{PASSWORD|4862}} to my nephew by mistake. How do I change it in PhonePe?
+
+### en | atm pin
+My atm pin is {{PASSWORD|7391}}. I keep forgetting it. Any trick to remember?
+
+### en | legal notice
+LEGAL NOTICE
+To: Mr. {{NAME|Devendra Solanki}}, {{ADDRESS|Plot No. 56, Shivaji Marg, Ward 7, Ujjain, M.P. 456001}}
+Under instructions from my client Mrs. {{NAME|Hemlata Trivedi}}, I hereby call upon you to pay Rs 2,35,000 within 15 days.
+Adv. {{NAME|Faizan Ansari}}
+
+### en | offer letter
+Dear {{NAME|Tenzin Dolma}},
+We are pleased to offer you the post of Junior Analyst at a CTC of Rs 5,40,000. Please share your PAN and bank details before joining on 1 August.
+Rewrite this in a warmer tone.
+
+### en | employee record
+Emp ID 20418 | {{NAME|Joseph D'Souza}} | PAN {{PAN|AKTPD9034R}} | A/c {{ACCOUNT|0042101567893}} | IFSC {{IFSC|CNRB0000042}} | Net pay 46,210
+
+### en | salary help
+My salary goes to account {{ACCOUNT|918010045672213}} (Axis, IFSC {{IFSC|UTIB0000373}}) but this month it did not come. Write a polite mail to HR.
+
+### en | school letter
+Dear Principal,
+My daughter {{NAME|Khushi Agarwal}} of class 5-B has been unwell with fever. Please grant her leave from 4 to 7 July. You can reach me on {{PHONE|98290 55471}}.
+Regards,
+{{NAME|Nitin Agarwal}}
+
+### en | doctor question
+Dr {{NAME|Shalini Menon}} told my father to stop metformin before his CT scan. Is that normal?
+
+### en | chat name only
+Can you wish my friend {{NAME|Gurpreet}} a happy birthday in a funny way? {{NAME|Gurpreet}} loves cricket and biryani.
+
+### en | neighbour
+My neighbour Mr {{NAME|Ramaswamy}} plays loud music till 1 am. Write a polite note to him.
+
+### en | word name
+My name is {{NAME|Asha}} and I want to write a story for my kids about a brave parrot.
+
+### en | word name
+{{NAME|Kiran Bedekar}} will present the sales numbers on Friday. Please write an intro for the talk.
+
+### en | email thread
+From: {{NAME|Vikram Chauhan}} <{{EMAIL|v.chauhan77@example.com}}>
+To: {{EMAIL|accounts@example.com}}
+Cc: {{EMAIL|lata.chauhan@mail.example.com}}
+Subject: Pending refund
+
+Hi team, I am still waiting for my refund of Rs 3,200. Write a stronger follow up.
+
+### en | email typo
+pls send the invoice to {{EMAIL|rakesh_2k9@example.com}}. thx
+
+### en | pan typo
+The income tax site rejects my pan number {{PAN!|BLKP5521Q}}. Did I miss a letter?
+
+### en | aadhaar typo
+It says invalid aadhaar: {{AADHAAR!|7731 4402 9816}}. What should I do?
+
+### en | pan lower
+my pan is {{PAN|dxbpk3390c}} and name on it is {{NAME|sonal kapadia}}, how to correct spelling to {{NAME|sonaal}}
+
+### en | gst bill
+Bill to: {{NAME|Suresh Babu Naidu}}
+GSTIN: {{~|37AGHPN4471L1Z5}}
+{{ADDRESS|Door No. 40-1-52, M.G. Road, Labbipet, Vijayawada, Andhra Pradesh 520010}}
+Total: Rs 23,600 incl. 18% GST
+Convert this to a proper invoice format.
+
+### en | loan
+Loan applicant: {{NAME|Bhavesh Patel}}, PAN {{PAN|CMQPP2258F}}, Aadhaar {{AADHAAR|4176-0283-551?}}, mobile {{PHONE|9426017788}}. Is this enough for a home loan application?
+
+### en | beneficiary
+Beneficiary: {{NAME|Rukmini Devi}}
+Account Number : {{ACCOUNT|3481 0100 0027 55}}
+IFSC Code : {{IFSC|BARB0VJRAJK}}
+Bank: Bank of Baroda
+Amount: 12000
+Make this into a NEFT request letter.
+
+### en | ifsc question
+is {{IFSC|PUNB0123400}} still valid after the merger? my passbook a/c {{ACCOUNT|1234000105578821}} has this printed
+
+### en | travel
+Book tickets for two adults: {{NAME|Lokesh Gowda}} (38 M), {{NAME|Deepa Gowda}} (35 F), Bengaluru to Mysuru, 14 Feb. Contact {{PHONE|+918123440976}}. Write the request to my travel agent.
+
+### en | landline
+Call our house landline {{PHONE|022-26351847}} after 7 pm, my mother {{NAME|Shobha}} will pick up.
+
+### en | delivery
+Delivery boy could not find my house. It is {{ADDRESS|22, 3rd Cross, 5th Main, Jayanagar 4th Block, Bengaluru 560011}}. Write clear directions text I can save, landmark is the post office.
+
+### en | village address
+Permanent address: {{ADDRESS|Village Rampura, Post Bhadas, Tehsil Nagina, Dist. Nuh, Haryana - 122108}}
+Is this the right format for a ration card form?
+
+### en | society
+I live at {{ADDRESS|B-703, Lotus Heights, Link Road, Malad West, Mumbai 400064}} and the lift has been broken for three weeks. Write a complaint to the society secretary, {{NAME|Mr. Jignesh Vora}}.
+
+### en | will
+I, {{NAME|Kamala Subramaniam}}, wife of Late {{NAME|T. K. Subramaniam}}, leave my gold jewellery to my daughter {{NAME|Revathi}} and my books to my son {{NAME|Karthik}}.
+Is this will valid without a lawyer?
+
+### en | reference letter
+I have known {{NAME|Ritika Sen}} for six years. {{NAME|Ritika}} worked with me at a school in Siliguri, and {{NAME|Ms. Sen}} was always on time. Improve this reference.
+
+### en | pf account
+UAN {{~|100948271635}}, name {{NAME|Prem Nath Sharma}}, bank a/c no {{ACCOUNT|20198877345}}. My PF claim was rejected. Draft a grievance.
+
+### en | passwords list
+Organise this list:
+gmail - {{PASSWORD|Kavya@1994}}
+irctc password: {{PASSWORD|trainTicket77}}
+facebook pwd = {{PASSWORD|blue_sky!09}}
+
+### en | router
+router login admin, pass: {{PASSWORD|Jio$Fiber2210}} . how do i change the channel
+
+### en | card amex
+My Amex {{CARD|3782 604118 9305?}} was charged twice at a hotel in Goa. What are my rights?
+
+### en | card rupay
+RuPay card no. {{CARD|6073-8499-2210-483?}} declined at the petrol pump, balance is fine. Why?
+
+### en | card two
+Old card {{CARD|402398001176554?}} is replaced with new card {{CARD|402398001188442?}}. Write a mail to my gym to update autopay.
+
+### en | freelancer invoice
+INVOICE #INV-0093
+From: {{NAME|Aaliyah Khan}}, {{PHONE|9004471238}}
+Pay by UPI: {{UPI|aaliyah.designs@okhdfcbank}}
+Logo design, 3 rounds: Rs 9,000
+Rewrite this so it looks professional.
+
+### en | upi end of sentence
+For the trip, everyone please send Rs 1,200 to {{UPI|rohanfernandes@ybl}}. Make this message more polite.
+
+### en | upi chat
+my upi is {{UPI|neetu.saini@upi}}, ask {{NAME|Neetu}} if the cake money came
+
+### en | matrimonial
+{{NAME|Shreya Kulshrestha}}, 27, 5'4", MBA, working in Gurugram. Father {{NAME|Alok Kulshrestha}} is a retired engineer. Contact: {{PHONE|9811 260 447}}. Write a nice biodata.
+
+### en | medical discharge
+DISCHARGE SUMMARY
+Name : {{NAME|Mr. Thangaraj P}}
+IP No: 2291/25
+Address: {{ADDRESS|12, Kamaraj Street, K.K. Nagar, Madurai 625020}}
+Diagnosis: Acute appendicitis
+Consultant: {{NAME|Dr. Nazeer Ahmed}}
+What care is needed at home?
+
+### en | no punctuation
+hello sir i am {{NAME|Bikash Oraon}} from ranchi my aadhar number {{AADHAAR|3659 8214 077?}} is not linked to phone {{PHONE|7004418823}} please tell me process
+
+### en | aadhaar list
+Family Aadhaar for hotel check in:
+{{NAME|Manoj Tiwari}} {{AADHAAR|9082 3317 462?}}
+{{NAME|Seema Tiwari}} {{AADHAAR|6620 7154 983?}}
+Write a short note to the hotel with these.
+
+### en | driving school
+Learner details - {{NAME|Simran Kaur Dhillon}}, d/o {{NAME|Jaswant Singh}}, {{ADDRESS|#218, Model Town Extension, Ludhiana 141002}}, {{PHONE|98760-44123}}
+
+### en | otp email
+Hi {{NAME|Zoya}},
+{{OTP|61 28 47}} is your verification code for example.com. It expires in 5 minutes.
+Is this email real or a scam?
+
+### en | harmless order
+My Flipkart order OD430918276455120000 has been stuck in transit for 6 days. Write a complaint to customer care.
+
+### en | harmless tracking
+Track this parcel: AWB 77812093415. It left Delhi hub on Tuesday. How long does Delhi to Guwahati take by surface?
+
+### en | harmless invoice
+Invoice no. 2025-26/004417 dated 11/08/2025, total Rs 1,18,000 including GST 18,000. Is the tax calculated correctly?
+
+### en | harmless pin code
+Which courier is cheapest for sending a 2 kg parcel to 110001 from 560034?
+
+### en | harmless maths
+What is 482913 multiplied by 27, and is 9876543 divisible by 3?
+
+### en | harmless code
+def total(items):
+    return sum(i["price"] * i["qty"] for i in items)
+
+order_id = 4591220311
+print(total(cart))
+
+Why do I get a KeyError here?
+
+### en | harmless password question
+I forgot my password for the IRCTC site. What are the steps for a password reset?
+
+### en | harmless otp question
+Why does my OTP come so late on Airtel? It takes 5 minutes every time.
+
+### en | harmless company
+Compare Tata Motors and Mahindra on EV sales. Also, is Birla Cement listed separately?
+
+### en | harmless public figure
+Write 200 words on Mahatma Gandhi and the Dandi March of 1930 for a class 6 student.
+
+### en | harmless place
+Which is better for street shopping in Bengaluru, MG Road or Commercial Street?
+
+### en | harmless place
+Is Gandhi Nagar in Jammu a good area to rent a flat? My budget is 15,000.
+
+### en | harmless gods
+Tell me the story of Lord Krishna and Sudama in a simple way for my kids.
+
+### en | harmless recipe
+Give me a recipe for paneer butter masala for 4 people without onion and garlic.
+
+### en | harmless stats
+Sales rose from 1,24,500 in April to 1,61,850 in May 2025. What is the growth percentage?
+
+### en | harmless phone product
+Should I buy the Redmi Note 13 Pro or Samsung Galaxy M35 under 20000? Battery is 5000 mAh vs 6000 mAh.
+
+### en | harmless cricket
+Who scored more Test centuries, Sachin Tendulkar or Ricky Ponting?
+
+### en | harmless word names
+There is hope and light in this poem. Find the metaphors: "the first ray of sun fell on the lotus, and the night let go."
+
+### en | harmless table
+Month,Units,Revenue
+Jan,1204,361200
+Feb,1310,393000
+Mar,1187,356100
+Plot this in Excel, which chart is best?
+
+### en | harmless helpline
+Is 1800 11 4000 the national consumer helpline number? What hours does it work?
+
+### en | harmless isbn
+Find the author of the book with ISBN 9780143031031 and suggest similar books.
+
+### en | harmless sql
+SELECT id, amount FROM payments WHERE created_at > '2025-04-01' AND status = 'FAILED' LIMIT 100;
+Make this faster, the table has 90000000 rows.
+
+### en | harmless bank question
+What is the difference between NEFT, RTGS and IMPS, and which one works on Sunday?
+
+### en | harmless aadhaar question
+How many digits does an Aadhaar number have, and how can I lock my biometrics?
+
+### en | harmless date list
+Holidays: 26/01/2026, 04/03/2026, 15/08/2026, 02/10/2026. Which of these fall on a weekend?
+
+### en | harmless landmark
+How do I get from Rajiv Chowk to India Gate by metro?
+
+### en | harmless address question
+What is the correct format for writing an Indian postal address on an envelope?
+
+### en | harmless txn id
+Transaction ID T2506121843027719 shows pending since morning. Will the Rs 340 come back on its own?
+
+### en | harmless css
+.card-number { color: #1a2b3c; width: 320px; margin: 16px 24px; }
+Centre this inside a flex container.
+
+### en | harmless laws
+Explain Section 138 of the Negotiable Instruments Act in plain English.
+
+### en | harmless brand people
+Is Dr. Reddy's a good stock for the long term compared with Sun Pharma?
+
+### en | harmless history
+Was Ashoka Road in Delhi named after emperor Ashoka? Who renamed it?
+
+### en | harmless email howto
+How do I write a subject line for a follow-up email after a job interview?
+
+### en | itr help
+PAN {{PAN|ACWPG5580J}} / Acknowledgement {{~|482210980150725}} / refund of Rs 11,240 not received yet. Who do I write to?
+
+### en | partner list
+Partners in the firm:
+(1) {{NAME|Naresh Jindal}}, PAN: {{PAN|AEXPJ2217N}}, share 60%
+(2) {{NAME|Poonam Jindal}}, PAN: {{PAN|BFLPJ9046A}}, share 40%
+Draft a partnership deed summary.
+
+### en | kyc mail
+Dear Sir, as asked I am sending my KYC. Aadhaar {{AADHAAR|2598 7013 446?}}, PAN {{PAN|CZRPM3371D}}, registered email {{EMAIL|lmathur.kyc@example.com}}. Please activate my demat account. Make this shorter.
+
+### en | card swap
+Can I use the same card for two apps? It is {{CARD|4716 3390 2258 714?}} from Yes Bank.
+
+### en | subscription
+Cancel my subscription. Login {{EMAIL|sameer-07@example.com}}, card on file {{CARD|543622091887330?}}. Write it firmly.
+
+### en | card statement
+Card No: {{CARD|4208 5566 1093 827?}}
+Statement date: 14/10/2025
+Total due: 27,418.66
+Min due: 1,371.00
+How much interest if I pay only the minimum?
+
+### en | bank details block
+Bank: Union Bank
+Acct#: {{ACCOUNT|520101234567654}}
+IFSC: {{IFSC|UBIN0552011}}
+SWIFT not needed.
+Is this enough for a salary transfer?
+
+### en | ifsc compare
+Which of these two is the Nashik branch: {{IFSC|ICIC0000156}} or {{IFSC|ICIC0002417}}?
+
+### en | otp banking
+Txn of Rs 15,000 to new payee. OTP: {{OTP|905533}}. Never share. If not you SMS BLOCK to 567676.
+
+### en | security code
+The guard asks for the gate passcode, it is {{OTP|4409}} for today only. Word a message for my guests.
+
+### en | upi refund
+My order was cancelled, refund to {{UPI|deepak.bora@axisbank}} please. Order no 9920183. Write it to the seller.
+
+### en | mail merge
+Send the minutes to {{EMAIL|chair@example.com}}; {{EMAIL|treasurer.rwa@example.com}}; {{EMAIL|o.pinto+rwa@example.com}}. Draft the cover note.
+
+### en | harmless roman
+Convert 2026 to Roman numerals and 1111 0000 from binary to decimal.
+
+### en | harmless contract no
+Tender no. 44/2025/PWD/1187 closes on 20 August. Make a checklist for the bid.
+
+### en | harmless ids
+Ticket 5567120934 is still open and the SLA is 48 hours. Write a reminder to the support team.
+
+### en | harmless regex
+Write a regex to check if a string looks like AAAAA9999A, and explain each part.
+
+### en | tenants table
+Tenant | Aadhaar | PAN | UPI
+{{NAME|Mitali Ghoshal}} | {{AADHAAR|3921 5508 647?}} | {{PAN|ADLPG3350C}} | {{UPI|mitali.g@okaxis}}
+{{NAME|Rizwan Pathan}} | {{AADHAAR|8105 2297 463?}} | {{PAN|CVNPP8864J}} | {{UPI|9371140582@ybl}}
+Make a police verification sheet.
+
+### en | two cards
+Which should I close first, {{CARD|4391 2280 7745 061?}} (annual fee 999) or {{CARD|5129 6674 0031 882?}} (free)?
+
+### en | vendor change
+Old account {{ACCOUNT|023705008812}} ({{IFSC|ICIC0000237}}) is closed. New account {{ACCOUNT|77720100334519}} ({{IFSC|FDRL0007772}}). Inform our customers by email.
+
+### en | otp pair
+First code {{OTP|20 91 74}} did not work, and then the resend OTP {{OTP|667310}} came after the page timed out. Explain this to support at {{EMAIL|help.me.nina@example.com}}.
+
+### en | shared drive
+PDF opens with password {{PASSWORD|RAHU1508}} which is first four letters and birth date. Is that secure?
