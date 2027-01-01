@@ -96,6 +96,6 @@ GitHub runs the tests on every push. Vercel publishes `main` at the same time, w
 - Tested only in Chromium. Safari, Firefox and real phones are untested.
 - Context can still identify you. Hiding a name does not hide a rare illness in a small town.
 - The name is a working title, and no licence has been chosen yet.
-- The extension is not in the Chrome Web Store. You have to build and load it yourself.
+- The extension is not in the Chrome Web Store. You have to build and load it yourself. The package and listing text are ready in [apps/extension/store](apps/extension/store/LISTING.md).
 
 More detail: [engine](packages/core/README.md), [names](packages/names/README.md), [website](apps/web/README.md), [extension](apps/extension/README.md), [accuracy](eval/README.md).

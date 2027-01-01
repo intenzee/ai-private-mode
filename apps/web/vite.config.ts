@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { join } from 'node:path';
 import { transform } from 'esbuild';
 import { defineConfig, type Plugin } from 'vite';
 
@@ -59,6 +60,7 @@ export default defineConfig({
     target: ['chrome107', 'safari16', 'firefox104'],
     outDir: 'dist',
     emptyOutDir: true,
+    rollupOptions: { input: ['index.html', 'privacy.html'].map((f) => join(import.meta.dirname, f)) },
     // No helper code that could load things by itself.
     modulePreload: false,
     assetsInlineLimit: 0,

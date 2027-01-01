@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The build adds the Content-Security-Policy here. See vite.config.ts. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Privacy: Private mode for AI chats</title>
+<meta name="description" content="What the website and the Chrome extension do with your text. Short version: it stays on your device.">
+<link rel="canonical" href="https://ai-private-mode.vercel.app/privacy.html">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<main class="words">
+  <p><a href="./">Private mode for AI chats</a></p>
+  <h1>Privacy</h1>
+  <p>Last changed 2 January 2027. This covers the website and the Chrome extension.</p>
+
+  <h2>The short version</h2>
+  <p>Your text and your private details stay on your device. They are never sent to us. We do not collect, sell or share them.</p>
+
+  <h2>What the Chrome extension reads</h2>
+  <p>It works only on chatgpt.com, gemini.google.com and claude.ai. There it reads the message you write or paste, and the AI's replies. It looks for details such as names, addresses, phone numbers, email addresses, ID numbers, bank and card details, passwords and one-time codes.</p>
+
+  <h2>What it does with them</h2>
+  <p>It swaps the details it finds for labels such as [PHONE-1] before your message goes to the AI site, and shows the real details to you in the reply. All of this happens inside your browser.</p>
+
+  <h2>What is kept, and for how long</h2>
+  <p>The list of hidden details is kept in the open tab's memory. It is gone when you reload or close the tab. The extension saves one thing in your browser: whether it should ask you before each message. Removing the extension deletes that too.</p>
+
+  <h2>What the AI site gets</h2>
+  <p>The message you send goes to ChatGPT, Gemini or Claude, and their own privacy rules apply to it. The extension can miss details, and anything it misses goes with the message. Those sites can also read their own message box while you type. Files, photos and voice are not checked.</p>
+
+  <h2>The website</h2>
+  <p>Text and PDFs you add are read in your browser and not uploaded. They are gone when you close the page. Our host, Vercel, sees that someone opened the page, including their internet address, and may keep its own logs for a time, as any web host does. Those logs never hold your text.</p>
+
+  <h2>Cookies, accounts and tracking</h2>
+  <p>None. No cookies, no accounts, no adverts and no usage statistics.</p>
+
+  <h2>Our promise on limited use</h2>
+  <p>The extension uses what it reads only to hide your details and show them back to you. It does not pass this data to anyone else, use it for adverts, use it to judge credit or lending, or let any person read it. This follows the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>Questions</h2>
+  <p>Ask on <a href="https://github.com/intenzee/ai-private-mode/issues" rel="noreferrer noopener">GitHub</a>. Questions there are public, so never include real private details. The full code is public too.</p>
+</main>
+</body>
+</html>

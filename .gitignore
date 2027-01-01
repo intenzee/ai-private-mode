@@ -9,3 +9,4 @@ playwright-report/
 BRIEF.md
 .vercel
 .env*
+*.zip

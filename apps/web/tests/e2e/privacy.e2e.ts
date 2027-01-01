@@ -106,3 +106,12 @@ test('links to AI chats carry no text and no referrer', async ({ page }) => {
   expect(new Set(rels)).toEqual(new Set(['noreferrer noopener']));
   await expect(page.locator('meta[name=referrer]')).toHaveAttribute('content', 'no-referrer');
 });
+
+test('the privacy page opens from the footer, under the same strict policy', async ({ page }) => {
+  await open(page);
+  await page.locator('footer').getByRole('link', { name: 'Privacy' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Privacy');
+  await expect(page.locator('meta[http-equiv=Content-Security-Policy]')).toHaveAttribute('content', /connect-src 'none'/);
+  await expect(page.locator('script')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+});
